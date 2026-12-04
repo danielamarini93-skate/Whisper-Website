@@ -1,6 +1,6 @@
 # Design thinking plan: shop product page
 
-_Stage 1 of 3 (design thinking → design build → design review) · Started 4 Dec 2026 · Status: **waiting for Dani's OK**_
+_Stage 1 of 3 (design thinking → design build → design review) · Started 4 Dec 2026 · Status: approved by Dani 4 Dec 2026 (prices incl. VAT; other questions TBC); in progress_
 
 ## What we're designing
 
@@ -16,24 +16,26 @@ A **product page template** for the Whisper online shop (WooCommerce + BeTheme),
 
 Each step lists what it produces and where it's saved.
 
-- [ ] **1. Inputs saved:** the e-commerce brief and price list, as Markdown in `docs/design-thinking/inputs/`, so the repo holds the source facts.
-- [ ] **2. Brief:** `docs/design-thinking/brief.md` (dani-studio template). Unknown facts are marked TBC.
-- [ ] **3. Preliminary audit of the current Whisper X page** (the review Dani asked for):
+- [x] **1. Inputs saved:** the e-commerce brief and price list, as Markdown in `docs/design-thinking/inputs/`, so the repo holds the source facts.
+- [x] **2. Brief:** `docs/design-thinking/brief.md` (dani-studio template). Unknown facts are marked TBC.
+- [x] **3. Preliminary audit of the current Whisper X page** (the review Dani asked for):
   - a UX heuristic review;
   - accessibility (WCAG 2.2 AA spot check);
   - SEO and performance basics;
   - the page's content checked against the brief and price list.
 
   Each point is labelled *observed / data / recommendation*, ranked by impact. Saved to `docs/design-thinking/audit.md`, with screenshots in `docs/design-thinking/audit/`.
-- [ ] **4. Competitor analysis:** 5 radio guide shops plus 2 best-in-class product pages from other sectors (list below). Saved to `docs/design-thinking/competitors.md`.
-- [ ] **5. Mobbin research** (web): product detail pages for hardware, bundles and quantity or volume pricing, and accessory cross-sell. Picks aren't saved to a Mobbin collection unless Dani asks. Saved to `docs/design-thinking/mobbin.md`.
-- [ ] **6. Proto-personas:** 3, not based on real research, with what to check listed. Saved to `docs/design-thinking/personas.md`.
-- [ ] **7. Strategy:** `docs/design-thinking/strategy.md` (dani-studio template).
+- [x] **4. Competitor analysis:** 5 radio guide shops plus 2 best-in-class product pages from other sectors (list below). Saved to `docs/design-thinking/competitors.md`.
+- [x] **5. Mobbin research** (web): product detail pages for hardware, bundles and quantity or volume pricing, and accessory cross-sell. Picks aren't saved to a Mobbin collection unless Dani asks. Saved to `docs/design-thinking/mobbin.md`.
+- [x] **6. Proto-personas:** 3, not based on real research, with what to check listed. Saved to `docs/design-thinking/personas.md`.
+- [x] **7. Strategy:** `docs/design-thinking/strategy.md` (dani-studio template).
 - [ ] **8. Summary:** `docs/design-thinking/summary.md`. It covers the problem, the key insights, the direction and what the concept shows.
 - [ ] **9. Quick HTML concept:** the Whisper X page as the template, mobile first, in UI Kit style. Published as an artifact; source in `docs/design-thinking/concept/`.
 - [ ] **10. Hand-over:** update `CLAUDE.md`, open a PR, and give a ranked next-steps list. The next step is Dani's concept review, then `/design-build` in Claude Design.
 
-## Proposed research choices (Dani to confirm)
+## Research choices (approved)
+
+Added at Dani's request: **an inventory of the old store** (whisper-system.net/whisper-store), so nothing it does is lost. It's in `audit.md`.
 
 **Competitors:**
 
