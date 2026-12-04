@@ -1,0 +1,113 @@
+# Design build summary: shop product page + system builder
+
+_Stage 2 of 3 · 5 Dec 2026 · Status: **built, waiting for Dani's review**_
+
+**Claude Design canvas:** https://claude.ai/artifact/YPGJk3ZEvCXHS334QPjB8g (private until shared from its Share menu)
+
+Built on the [Whisper UI Kit](https://claude.ai/artifact/9Qg4axyQyZoYDvsheAM6wE), installed on the canvas, so the Theme menu shows the kit's colours and type. Light theme only; phone 390 px and desktop 1440 px. Screens for the client.
+
+## What's on the canvas
+
+| Row | Frames | States |
+|---|---|---|
+| **1 · Product page: Whisper X** | Desktop; phone | Default; specs accordion open (phone); on sale; out of stock; added to basket (desktop and phone, side basket open) |
+| **2 · System builder (step 2)** | Desktop ×2, phone ×2, side basket | Started from Whisper X (1 receiver); 30 guests on the Whisper X standard kit; over 60 guests (quote prompt, phone); all added to basket |
+| **3 · Template check** | Infinity transmitter (desktop); charging base for Whisper X (phone) | Same layout, fed by different product data |
+| **4 · Header** | Desktop closed, Technology open, "Get your Whisper" open; phone menu | Copied from whisper-system.net |
+| **5 · Every section expanded** | Desktop; phone | All accordions open, for any of the 15 products (Tweaks → product) |
+
+The frames marked as interactive work in Play: quantity steppers, the gallery thumbnails, "Add to basket" (opens the side basket), "Add" in "Complete your system", the kit presets and guest/guide steppers in the builder, and "Add all to basket".
+
+## Design decisions (from Dani's feedback of 5 Dec)
+
+- **The product page is a shop page, and minimal.** Above the fold: gallery, name, one line, price incl. VAT, SKU, stock, four key facts, a "receives only" note, quantity and "Add to basket". Then one quiet link, "Need a whole system? Build it", and a single trust line (warranty, lifetime support, returns).
+- **Technical detail is in accordions** (the kit's Accordion), keeping every section of the old store: Description, Technical info for this product, Technical info for what it needs (the transmitter on a receiver page, the receivers on the transmitter page), What's in the box, User manual, Delivery, returns and warranty, and FAQ. Closed by default on desktop, as the kit says for product pages. Inside the panels, content is laid out as real tables, not lines of text: specs grouped into Radio, Audio, Battery and charging, Size and weight, Warranty and support; an X / Y / transmitter compare table with the current product highlighted; What's in the box and Delivery as two-column tables; the user manual as download rows (PDF, size, Download).
+- **All 15 products have their full specs**, from the e-commerce brief (sections 6–9). The English content is in [`product-content.md`](product-content.md), and the canvas reads the same data.
+- **"Goes well with"**: four compatible products in one row (two on phone), each with a small "Add".
+- **The system builder is its own step**, between the product page and the basket, with a 3-step indicator (Product → Your system → Basket and checkout):
+  - **"Start from a kit":** guests and guides steppers, and three kit presets (Whisper X standard, Whisper X with UV-C, Whisper Y). A preset fills the table, following the price list's kits: one base or case per 30 receivers, one bag per 60, and a clip mic, USB-C cable and dual adapter per transmitter.
+  - **"Mix and match":** all 15 products, grouped by shop category, each with unit price, quantity stepper and line total. Any line can be changed.
+  - **"Your system":** counts, live checks ("Add a transmitter: receivers need one to hear the guide"; "Charging for all 30 Whisper X"), total incl. VAT, price per guest, "Add all to basket", "Get a quote", "Rent instead".
+  - **Over 60 receivers:** an info alert offers a quote.
+  - **Check value:** 30 guests on Whisper X standard = €3,241.00 (€108.03 per guest), as in the concept.
+- **Side basket**: slides in after "Add to basket". For a single receiver it shows "Complete your system" (transmitter and charging base, one tap each, plus "Build the whole system"). After the builder it lists the whole system with the price per guest.
+- **Header**: the live nav as it is (Technology, Solutions, Sport Shop, About; "Get your Whisper" with Rent, Buy online, Custom order), built with the kit's Header.
+
+## Template: what changes per product
+
+The product page is one layout fed by product data (WooCommerce fields and attributes):
+
+| Block | Receiver | Transmitter | Accessory |
+|---|---|---|---|
+| Eyebrow | "Infinity™ receiver" | "Infinity™ transmitter" | Shop category |
+| Key facts (4) | Battery, weight, range, charge time | Band, range, receivers, charging | Capacity, charge time, contacts, fits |
+| Note | Receives only; needs a transmitter | Talks to X and Y; add receivers | "Fits Whisper X only" |
+| "Build it" link | Shown | Shown | Hidden |
+| Accordions | 7 | 7 | 5 (bases, case) or 3 (bag, mics, cables, lanyards) |
+| Related row | "Goes well with" | "Microphones and power" | "Works with" |
+
+## Kit components used
+
+Header, Button (primary, secondary, ghost), IconButton, Icon, Badge, Accordion and Alert, mounted from the kit's bundle.
+
+**New patterns, proposed as kit additions** (built as canvas markup for now): ProductBuyBox (gallery + buy box), quantity stepper, shop product card, SystemBuilderTable (kit presets, rows, summary) and SideBasket.
+
+## Kit update to propose
+
+- **Accordion with rich content:** the kit's Accordion only takes plain-text answers. The shop panels need tables and download rows, so they are built from the kit's accordion classes (`wh-acc`, `wh-acc__item`, `wh-acc__btn`, `wh-acc__panel`). Proposal: let the kit Accordion take any content in a panel.
+
+## Assumptions and TBC
+
+- **Copy:** translated from the e-commerce brief and price list. TBC items are marked on the screens: delivery times and costs, returns wording, box contents, the manual PDF files (the download rows link to placeholders), and how many receivers one transmitter serves.
+- **Photos:** only cut-outs of Whisper X, Y and the transmitter exist; other tiles say "Photo TBC".
+- **Sale state:** the price (10% off) is an example only.
+- **Out of stock:** the "back in [date]" line and "ask us when it is back" are proposals.
+- **Nav:** copied exactly. One proposal: "Buy online" points to the shop home (`/whisper-store/`), because the live nav has no route to Whisper X, Y or the transmitter. The Black Friday promo is left out, because the offer has ended.
+- **Tokens:** the kit publishes `tokens.json` but no `tokens.css`, so the canvas carries a `tokens.css` written from `tokens.json` (light values).
+- **Side basket after the builder** shows the 30-guest system; in a real build it lists whatever the table holds.
+
+## Next steps (ranked)
+
+1. **Dani reviews the canvas:** what to keep, change or drop. Then share it with the client from the canvas's Share menu.
+2. **Whisper:** answer the TBC list above, and supply photos of the base, case, bag, microphones and lanyards.
+3. **Site owner:** confirm that one click can add a whole system to the WooCommerce basket (a plugin or a child theme function), and that a side basket is possible on BeTheme.
+4. **Dani:** decide whether the new patterns (buy box, stepper, product card, builder table, side basket) join the UI Kit.
+5. **`/design-review`:** accessibility and copy pass on the approved screens, then the hand-off notes for the site owner.
+
+## Update: the whole Infinity shop (4 Dec 2026)
+
+Built from the Whisper Infinity price list (PDF, IT) and checked against the live Technology page.
+
+- **Screens added:**
+  - shop home, desktop and phone (row 6);
+  - category with filter chips, desktop and phone, plus one filtered by "charging" (row 6);
+  - a desktop product page for all 15 products, plus phone pages for the transmitter and the clip mic (row 7);
+  - basket, checkout and order confirmed, desktop and phone (row 8).
+- **Images:** product cut-outs and dimension drawings taken from the PDF. They're low resolution, so Whisper needs to supply high-resolution files.
+- **Kits:** the PDF's 3 kits (page 12) are presets in the builder. For 30 guests and 1 guide, incl. VAT:
+  - Whisper X standard: €3,241.00;
+  - Whisper X with UV-C: €3,381.00;
+  - Whisper Y: €3,241.00.
+- **Coming soon:** Travel Kit bag Small (48 X / 44 Y) and Large (60 X / 66 Y). No price, with a "Notify me" button.
+- **Product page, changed after Dani's feedback:** no accordions.
+  - The buy box is on the right.
+  - Below it, real tabs: Overview, Technical info, Essentials, Downloads, FAQ.
+  - **Technical info:** the dimension drawing next to 4 key figures in teal on dark tiles, then one spec table in card style. Each group is a row: a teal icon and the group name on the left, then the specs four across, with each label right above its value. On phone it's the same card, with the group name above its specs and the specs two across.
+  - **Essentials** (one-word tab name; other options: Compatibility, System):
+    - top row: two equal cards, In the box (picture and items) and Delivery and care (delivery, 2-year warranty, lifetime support);
+    - below: "Works with" as a row of 4 product cards, each with a picture, a tag ("Needed: one per guide" in teal), the name, the price and Add.
+    - The compare table is gone.
+  - Only the chosen tab shows, so related products come up sooner.
+- **Product cards line up:** names take two lines, and the price and Add button are pinned to the bottom of each card.
+- **Matched to the live site (whisper-system.net):**
+  - spec tables follow `.specs-compare`: uppercase column heads, zebra rows with rounded ends, no borders;
+  - the FAQ uses the `mfn-toggle` +/− pattern, in two columns, with "Good to know. Frequently asked." as the heading;
+  - category cards follow the "Charging and carrying" cards.
+- **New fact from the live site:** one transmitter serves 100+ receivers.
+- **Conflicts, TBC with Whisper:**
+  - Whisper Y battery: 150 h in the price list, "up to 160 h" on the live site.
+  - Names: the live site uses X-Charge, X-Charge UV, Y-Charge, Transmitter Charge and Round Bag; the price list uses none of them.
+- **Checkout, TBC:** countries, courier options and costs, payment methods, Italian invoice fields (SDI / PEC), terms of sale. The names in the checkout are examples.
+- **Kit update to propose:** the "Accordion with rich content" proposal is withdrawn. The shop now needs two components instead: Tabs and a FAQ toggle list.
+- **Look:** a dark "techy" version (graphite image stages, grey page, dark bands) was tried and reverted at Dani's request. The shop stays on the light UI Kit look.
+- **All products:** every product page uses the same component, so all 15 get the tabs, the spec table and Essentials.
