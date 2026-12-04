@@ -14,13 +14,15 @@ Built on the [Whisper UI Kit](https://claude.ai/artifact/9Qg4axyQyZoYDvsheAM6wE)
 | **2 · System builder (step 2)** | Desktop ×2, phone ×2, side basket | Started from Whisper X (1 receiver); 30 guests on the Whisper X standard kit; over 60 guests (quote prompt, phone); all added to basket |
 | **3 · Template check** | Infinity transmitter (desktop); charging base for Whisper X (phone) | Same layout, fed by different product data |
 | **4 · Header** | Desktop closed, Technology open, "Get your Whisper" open; phone menu | Copied from whisper-system.net |
+| **5 · Every section expanded** | Desktop; phone | All accordions open, for any of the 15 products (Tweaks → product) |
 
 The frames marked as interactive work in Play: quantity steppers, the gallery thumbnails, "Add to basket" (opens the side basket), "Add" in "Complete your system", the kit presets and guest/guide steppers in the builder, and "Add all to basket".
 
 ## Design decisions (from Dani's feedback of 5 Dec)
 
 - **The product page is a shop page, and minimal.** Above the fold: gallery, name, one line, price incl. VAT, SKU, stock, four key facts, a "receives only" note, quantity and "Add to basket". Then one quiet link, "Need a whole system? Build it", and a single trust line (warranty, lifetime support, returns).
-- **Technical detail is in accordions** (the kit's Accordion): specifications, what's in the box, delivery and returns, warranty and support, documents, and one FAQ (mixing X and Y). Closed by default on desktop, as the kit says for product pages.
+- **Technical detail is in accordions** (the kit's Accordion), keeping every section of the old store: Description, Technical info for this product, Technical info for what it needs (the transmitter on a receiver page, the receivers on the transmitter page), What's in the box, User manual, Delivery, returns and warranty, and FAQ. Closed by default on desktop, as the kit says for product pages.
+- **All 15 products have their full specs**, from the e-commerce brief (sections 6–9). The English content is in [`product-content.md`](product-content.md), and the canvas reads the same data.
 - **"Goes well with"**: four compatible products in one row (two on phone), each with a small "Add".
 - **The system builder is its own step**, between the product page and the basket, with a 3-step indicator (Product → Your system → Basket and checkout):
   - **"Start from a kit":** guests and guides steppers, and three kit presets (Whisper X standard, Whisper X with UV-C, Whisper Y). A preset fills the table, following the price list's kits: one base or case per 30 receivers, one bag per 60, and a clip mic, USB-C cable and dual adapter per transmitter.
@@ -41,7 +43,7 @@ The product page is one layout fed by product data (WooCommerce fields and attri
 | Key facts (4) | Battery, weight, range, charge time | Band, range, receivers, charging | Capacity, charge time, contacts, fits |
 | Note | Receives only; needs a transmitter | Talks to X and Y; add receivers | "Fits Whisper X only" |
 | "Build it" link | Shown | Shown | Hidden |
-| Accordions | 6 | 5 | 4 |
+| Accordions | 7 | 7 | 5 (bases, case) or 3 (bag, mics, cables, lanyards) |
 | Related row | "Goes well with" | "Microphones and power" | "Works with" |
 
 ## Kit components used
@@ -52,7 +54,7 @@ Header, Button (primary, secondary, ghost), IconButton, Icon, Badge, Accordion a
 
 ## Assumptions and TBC
 
-- **Copy:** drafted from the brief and price list. TBC items are marked on the screens: delivery times and costs, returns wording, box contents, transmitter and base specs, document links.
+- **Copy:** translated from the e-commerce brief and price list. TBC items are marked on the screens: delivery times and costs, returns wording, box contents, manual links, and how many receivers one transmitter serves.
 - **Photos:** only cut-outs of Whisper X, Y and the transmitter exist; other tiles say "Photo TBC".
 - **Sale state:** the price (10% off) is an example only.
 - **Out of stock:** the "back in [date]" line and "ask us when it is back" are proposals.
