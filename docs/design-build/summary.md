@@ -91,7 +91,9 @@ Built from the Whisper Infinity price list (PDF, IT) and checked against the liv
 - **Coming soon:** Travel Kit bag Small (48 X / 44 Y) and Large (60 X / 66 Y). No price, with a "Notify me" button.
 - **Product page, changed after Dani's feedback:** no accordions.
   - The buy box is on the right.
-  - Below it, real tabs: Overview, Technical info (wide table with the drawing), Works with (compare table), In the box and delivery (cards), Downloads, FAQ.
+  - Below it, real tabs: Overview, Technical info, In the box and works with, Downloads, FAQ.
+  - **Technical info:** the dimension drawing next to 4 key figures in teal on dark tiles, then one card per spec group with a teal icon. Each label sits right above its value, so there are no wide rows to scan.
+  - **In the box and works with:** a picture of the product next to what's in the box, then picture cards of what it works with. Each card has a one-line reason ("Needed: one per guide" in teal), the price and an Add button. Delivery, warranty and support sit in a slim strip. The compare table is gone.
   - Only the chosen tab shows, so related products come up sooner.
 - **Product cards line up:** names take two lines, and the price and Add button are pinned to the bottom of each card.
 - **Matched to the live site (whisper-system.net):**
