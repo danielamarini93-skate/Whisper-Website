@@ -61,7 +61,7 @@ An ultra-light receiver worn directly on the ear, with no earbuds or cables. The
 - **Does Whisper X need earbuds?** No. It sits directly on the ear, with a built-in speaker.
 - **What else does a group need?** One Infinity transmitter for the guide and a charging base for every 30 Whisper X. The system builder works it out for you.
 - **Can several groups work in the same place?** Yes. INFINITY picks a free channel on its own, so groups don't hear each other.
-- **How many receivers can one transmitter serve?** TBC with Whisper.
+- **How many receivers can one transmitter serve?** 100+ receivers per transmitter (from the live site).
 
 **Related:** Infinity transmitter; Charging base for Whisper X (30); UV-C charging and sanitising case, Whisper X (30); Travel Kit carry bag; Tubular lanyard for receivers
 
