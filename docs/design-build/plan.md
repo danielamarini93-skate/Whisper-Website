@@ -1,6 +1,6 @@
 # Design build plan: shop product page + system builder
 
-_Stage 2 of 3 (design thinking → **design build** → design review) · 5 Dec 2026 · Status: **waiting for Dani's OK**_
+_Stage 2 of 3 (design thinking → **design build** → design review) · 5 Dec 2026 · Status: **approved by Dani 5 Dec 2026**_
 
 **Inputs:**
 - [`../design-thinking/summary.md`](../design-thinking/summary.md), including Dani's feedback of 5 Dec;
@@ -49,12 +49,9 @@ _Stage 2 of 3 (design thinking → **design build** → design review) · 5 Dec 
 - **SystemBuilderTable:** product rows, quantity stepper, line total, kit presets, summary.
 - **SideBasket:** line items, subtotal, "Complete your system".
 
-## Open questions
-1. **Breakpoints:** are phone + desktop enough, or do you want tablet too?
-2. **Done means:**
-   - screens to present to the client;
-   - a clickable prototype (product page → builder → basket);
-   - or a developer hand-off for the site owner (component notes plus WooCommerce mapping)?
-3. **Nav proposal:** OK to add a shop link for the Infinity range (see `live-nav.md`), or copy the live nav exactly?
-4. **Dark theme:** design it too, or light only for now? The live site is light.
-5. **Copy:** I draft it from the brief and price list as we go (TBC items stay marked). OK?
+## Answers (Dani, 5 Dec 2026)
+1. **Breakpoints:** phone (390 px) and desktop (1440 px).
+2. **Done means:** screens to present to the client.
+3. **Nav:** not answered. Default: copy the live nav exactly; the Infinity shop link is shown only as a marked proposal.
+4. **Theme:** light only.
+5. **Copy:** not answered. Default: drafted from the brief and price list, TBC items marked.
