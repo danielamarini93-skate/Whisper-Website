@@ -36,7 +36,8 @@ Full detail: [`docs/PROJECT-BRIEF.md`](docs/PROJECT-BRIEF.md) and the UI Kit's b
 | Every design, study and audit (artifact links) | [`docs/artifacts.md`](docs/artifacts.md) |
 | Website copy, EN and IT (source) | [`docs/copy/`](docs/copy/) |
 | BeTheme child theme, snippets, demo | [`wordpress/betheme-child-whisper/`](wordpress/betheme-child-whisper/README.md) |
-| Process outputs | `docs/design-thinking/`, `docs/design-build/`, `docs/design-review/` (none yet) |
+| Shop product page: design thinking (audit, research, strategy, concept) | [`docs/design-thinking/`](docs/design-thinking/summary.md) |
+| Process outputs still to come | `docs/design-build/`, `docs/design-review/` |
 
 ## Status (8 Nov 2026)
 
@@ -45,6 +46,13 @@ Full detail: [`docs/PROJECT-BRIEF.md`](docs/PROJECT-BRIEF.md) and the UI Kit's b
   - the UI Kit, rebuilt with its images re-uploaded.
 - **Website copy (EN and IT):** read-only pages, built from `docs/copy/*.md`. The Markdown is the version to edit; republish the pages after changes.
 - **Child theme:** written, but not yet installed or tested in WordPress. Installing it on staging is the site owner's job, not Dani's.
+- **Shop (WooCommerce), started 4 Dec 2026:**
+  - one product page template for all 15 products, worked on Whisper X, English only;
+  - prices incl. VAT, from the price list in `docs/design-thinking/inputs/`;
+  - design thinking done; concept: https://claude.ai/artifact/PGUhTzjrTKZMvtJk63A5eN;
+  - next: Dani's review, then `/design-build`.
+
+  The dev page's €459 price is a mistake: Whisper X is €90.
 - **Open items** (copy to check, quote attribution, live-site fixes): see the brief.
 
 ## Repository

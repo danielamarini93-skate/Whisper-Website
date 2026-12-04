@@ -1,0 +1,583 @@
+<title>Whisper X receiver</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&display=swap">
+<style>
+/* Hallmark · shape: product page (shop template) · genre: modern-minimal · theme: Whisper UI Kit (project design system, by request) · signature: build your system from a group size · nav: kit header · footer: kit footer · v2.0.0 */
+/* critique · P4 H4 E4 S5 R4 V3 · the page argues a group buys a system, not a receiver; the builder is the one idea */
+/* Hallmark · waive 2b · single-hue teal ramp from two kit tokens, on one 32px head · the Whisper UI Kit gradient highlight, the brand's one accent */
+/* Hallmark · waive 38iii · teal gradient on the two words "every guest" in one head · the Whisper UI Kit's highlight rule (.wh-hl), used once */
+
+/* Layout concept: breadcrumb, then gallery beside a buy box (stacked on phones); the system builder as its own band; then proof, compare, specs, accessories, FAQ, a dark quote band. Whisper UI Kit tokens. */
+:root{
+  --bg:#ffffff; --bg-alt:#f4f4f4; --surface:#ffffff; --ink:#1b1b1b; --body:#3a3a3a; --muted:#646464; --line:#e4e4e4;
+  --btn:#2b2b2b; --btn-hover:#000000; --on-btn:#ffffff;
+  --surface-dark:#000000; --on-dark:#fafafa; --on-dark-muted:#a8a8a8;
+  --teal-text:#0a6e71; --teal-soft:#e8fbfb; --focus:#0a6e71; --focus-on-dark:#5fe0e3;
+  --grad-teal-start:#1f5256; --grad-teal-end:#35949a; --grad-teal-dark-start:#2a9a9f; --grad-teal-dark-end:#8af3f4;
+  --grad-ink-start:#1b1b1b; --grad-ink-end:#4a4a4a; --grad-surface-start:#2e2e2e; --grad-surface-end:#050505;
+  --grad-btn-start:#454545; --grad-btn-end:#1a1a1a; --red:#e52226; --success:#1e6b45;
+  --note-bg:#fff4d6; --note-ink:#6b4a00;
+  --paper-on-dark:#fafafa; --ink-on-paper:#111111; --paper-on-dark-hover:#d9d9d9; --line-on-dark:rgba(250,250,250,.7); --drop:rgba(0,0,0,.45);
+  --shadow-card-hover:0 14px 34px rgba(0,0,0,.12); --shadow-product:0 16px 18px rgba(0,0,0,.22);
+  --r-sm:8px; --r-md:12px; --r-lg:14px; --r-pill:999px;
+  --font:"Geist",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --container:1256px;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0b0b0b; --bg-alt:#151515; --surface:#1c1c1c; --ink:#f2f2f2; --body:#d0d0d0; --muted:#a3a3a3; --line:#2e2e2e;
+  --btn:#f2f2f2; --btn-hover:#cfcfcf; --on-btn:#111111; --teal-text:#5fe0e3; --teal-soft:#0d2526; --focus:#5fe0e3;
+  --grad-teal-start:#2a9a9f; --grad-teal-end:#8af3f4; --grad-ink-start:#f2f2f2; --grad-ink-end:#a8a8a8;
+  --grad-btn-start:#ffffff; --grad-btn-end:#cfcfcf; --success:#5fd39a; --note-bg:#3a2e0e; --note-ink:#f6d98a;
+  --shadow-card-hover:0 14px 34px rgba(0,0,0,.6); color-scheme:dark }}
+:root[data-theme="dark"]{
+  --bg:#0b0b0b; --bg-alt:#151515; --surface:#1c1c1c; --ink:#f2f2f2; --body:#d0d0d0; --muted:#a3a3a3; --line:#2e2e2e;
+  --btn:#f2f2f2; --btn-hover:#cfcfcf; --on-btn:#111111; --teal-text:#5fe0e3; --teal-soft:#0d2526; --focus:#5fe0e3;
+  --grad-teal-start:#2a9a9f; --grad-teal-end:#8af3f4; --grad-ink-start:#f2f2f2; --grad-ink-end:#a8a8a8;
+  --grad-btn-start:#ffffff; --grad-btn-end:#cfcfcf; --success:#5fd39a; --note-bg:#3a2e0e; --note-ink:#f6d98a;
+  --shadow-card-hover:0 14px 34px rgba(0,0,0,.6); color-scheme:dark }
+
+*{box-sizing:border-box}
+html,body{overflow-x:clip}
+body{background:var(--bg);color:var(--body);font:400 16px/1.55 var(--font);-webkit-font-smoothing:antialiased;font-variant-numeric:tabular-nums}
+img{max-width:100%;display:block}
+a{color:var(--teal-text);text-underline-offset:3px}
+a:hover{color:var(--ink)}
+:focus-visible{outline:2px solid var(--focus);outline-offset:3px;border-radius:6px}
+h1,h2,h3{color:var(--ink);margin:0;font-weight:400;letter-spacing:-.02em;text-wrap:balance;overflow-wrap:break-word;min-width:0}
+p{margin:0}
+.wrap{max-width:var(--container);margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.hl{background:linear-gradient(90deg,var(--grad-teal-start),var(--grad-teal-end));-webkit-background-clip:text;background-clip:text;color:transparent}
+.small{font-size:14px;color:var(--muted)}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* header */
+.hdr{border-bottom:1px solid var(--line);background:var(--bg)}
+.hdr .wrap{display:flex;align-items:center;gap:24px;min-height:72px}
+.hdr .logo{height:30px;width:auto}
+.hdr .logo-dark{display:none}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .hdr .logo{display:none}:root:not([data-theme="light"]) .hdr .logo-dark{display:block}}
+:root[data-theme="dark"] .hdr .logo{display:none}:root[data-theme="dark"] .hdr .logo-dark{display:block}
+.hdr nav{display:flex;gap:4px;margin-left:auto}
+.hdr nav a{color:var(--ink);text-decoration:none;font-size:15px;padding:12px 16px;border-radius:var(--r-pill);min-height:44px;display:inline-flex;align-items:center}
+.hdr nav a:hover{background:var(--bg-alt)}
+.hdr .basket{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%;background:var(--bg-alt);color:var(--ink);text-decoration:none;position:relative}
+.hdr .basket b{position:absolute;top:-2px;right:-2px;min-width:20px;height:20px;border-radius:10px;background:var(--btn);color:var(--on-btn);font-size:12px;font-weight:500;display:grid;place-items:center;padding:0 4px}
+@media (max-width:860px){.hdr nav{display:none}.hdr .basket{margin-left:auto}}
+
+/* breadcrumb */
+.crumbs{padding-block:20px 8px;font-size:14px;color:var(--muted)}
+.crumbs ol{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.crumbs li+li::before{content:"/";margin-right:8px;color:var(--line)}
+.crumbs a{color:var(--muted)}
+
+/* hero: gallery + buy box */
+.pdp{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:40px;padding-block:16px 64px;align-items:start}
+@media (max-width:900px){.pdp{grid-template-columns:minmax(0,1fr);gap:24px;padding-bottom:40px}}
+.gallery{position:sticky;top:24px}
+@media (max-width:900px){.gallery{position:static}}
+.stage{background:linear-gradient(160deg,var(--grad-surface-start),var(--grad-surface-end));border-radius:var(--r-lg);aspect-ratio:1/1;max-width:100%;display:grid;place-items:center;overflow:hidden;position:relative}
+.stage img{width:62%;filter:drop-shadow(0 24px 24px var(--drop))}
+.stage .slot{position:absolute;inset:auto 16px 16px auto;color:var(--on-dark-muted);font-size:13px}
+.thumbs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:12px}
+.thumbs button{appearance:none;border:1px solid var(--line);background:var(--bg-alt);border-radius:var(--r-md);aspect-ratio:1/1;padding:8px;cursor:pointer;display:grid;place-items:center;color:var(--muted);font:inherit;font-size:12px;text-align:center;line-height:1.3}
+.thumbs button[aria-current="true"]{border-color:var(--ink)}
+.thumbs img{width:70%}
+
+.buy h1{font-size:clamp(30px,4vw,40px);line-height:1.1;font-weight:300}
+.buy .lead{font-size:18px;color:var(--body);margin-top:12px;max-width:46ch}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin:24px 0;border:1px solid var(--line);border-radius:var(--r-md);overflow:hidden}
+.facts div{padding:16px 12px;border-left:1px solid var(--line)}
+.facts div:first-child{border-left:0}
+.facts strong{display:block;font-size:22px;font-weight:500;color:var(--ink);line-height:1.1}
+.facts span{font-size:13px;color:var(--muted)}
+@media (max-width:420px){.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.facts div:nth-child(3){border-left:0}.facts div:nth-child(n+3){border-top:1px solid var(--line)}}
+
+.price{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px}
+.price .now{font-size:34px;font-weight:500;color:var(--ink);letter-spacing:-.02em}
+.price .vat{font-size:14px;color:var(--muted)}
+.price .sku{margin-left:auto;font-size:13px;color:var(--muted)}
+
+.modes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:20px 0 16px;border:0;padding:0}
+.modes legend{font-size:14px;color:var(--muted);margin-bottom:8px;padding:0}
+.mode{position:relative;display:block;border:1px solid var(--line);border-radius:var(--r-md);padding:16px 16px 16px 44px;cursor:pointer;background:var(--surface);min-height:72px}
+.mode input{position:absolute;left:14px;top:16px;width:18px;height:18px;accent-color:var(--btn);margin:0}
+.mode strong{display:block;color:var(--ink);font-weight:500}
+.mode span{font-size:14px;color:var(--muted)}
+.mode:has(input:checked){border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+@media (max-width:480px){.modes{grid-template-columns:minmax(0,1fr)}.mode{min-height:0}}
+
+.needs{display:flex;gap:12px;align-items:flex-start;background:var(--teal-soft);border-radius:var(--r-md);padding:16px 16px;margin-bottom:16px;font-size:15px;color:var(--ink)}
+.needs svg{flex:none;margin-top:4px;color:var(--teal-text)}
+.needs button{appearance:none;background:none;border:0;padding:0;font:inherit;color:var(--teal-text);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+
+.row{display:flex;gap:12px;align-items:stretch}
+.stepper{display:inline-flex;align-items:center;border:1px solid var(--line);border-radius:var(--r-pill);background:var(--surface);flex:none}
+.stepper button{appearance:none;border:0;background:none;width:44px;height:48px;font-size:20px;color:var(--ink);cursor:pointer;border-radius:var(--r-pill)}
+.stepper button:hover{background:var(--bg-alt)}
+.stepper input{width:44px;border:0;background:none;text-align:center;font:500 16px var(--font);color:var(--ink);-moz-appearance:textfield}
+.stepper input::-webkit-inner-spin-button{appearance:none}
+.btn{appearance:none;border:0;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:48px;padding:0 24px;border-radius:var(--r-pill);font:500 13px var(--font);letter-spacing:.04em;text-transform:uppercase;text-decoration:none;white-space:nowrap}
+.btn-primary{background:linear-gradient(180deg,var(--grad-btn-start),var(--grad-btn-end));color:var(--on-btn);flex:1}
+.btn-primary:hover{background:var(--btn-hover)}
+.btn-secondary{background:none;color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+.btn-secondary:hover{background:var(--ink);color:var(--bg)}
+.btn:active,.card button:active,.stepper button:active,.seg label:active{transform:translateY(1px)}
+.btn svg{transition:transform .2s ease}
+.btn:hover svg{transform:translateX(3px)}
+.alt{margin-top:12px;font-size:14px;color:var(--muted)}
+.paylater{margin-top:12px;font-size:14px;color:var(--muted)}
+
+.trust{list-style:none;margin:24px 0 0;padding:0;border-top:1px solid var(--line)}
+.trust li{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-bottom:1px solid var(--line);font-size:15px;color:var(--ink)}
+.trust li span{color:var(--muted);font-size:14px;display:block}
+.trust svg{flex:none;color:var(--teal-text);margin-top:4px}
+.pay{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.pay span{font-size:12px;font-weight:500;color:var(--body);border:1px solid var(--line);border-radius:6px;padding:4px 8px;background:var(--surface)}
+
+/* template note chips */
+.note{display:none;font-size:12px;line-height:1.3;background:var(--note-bg);color:var(--note-ink);border-radius:6px;padding:4px 8px;margin:8px 0;width:max-content;max-width:100%}
+body.notes .note{display:block}
+.notes-toggle{position:fixed;z-index:20;left:max(16px,env(safe-area-inset-left,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));appearance:none;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:var(--r-pill);font:500 13px var(--font);padding:0 16px;min-height:44px;cursor:pointer}
+@media (max-width:900px){.notes-toggle{bottom:calc(88px + env(safe-area-inset-bottom,0px))}}
+
+/* builder band */
+.band{background:var(--bg-alt);padding-block:64px}
+.band h2,.sec h2{font-size:clamp(26px,3.2vw,32px);font-weight:300;line-height:1.15}
+.band .intro{margin-top:12px;max-width:60ch}
+.builder{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,420px);gap:40px;margin-top:32px;align-items:start}
+@media (max-width:900px){.builder{grid-template-columns:minmax(0,1fr)}}
+.controls{display:flex;flex-direction:column;gap:12px}
+.ctl{background:var(--surface);border-radius:var(--r-md);padding:20px 20px;display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;justify-content:space-between}
+.ctl > div:first-child{min-width:0;flex:1 1 220px}
+.ctl label,.ctl .lab{color:var(--ink);font-weight:500;display:block}
+.ctl .hint{font-size:14px;color:var(--muted)}
+.seg{display:inline-flex;flex-wrap:wrap;gap:8px}
+.seg label{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:1px solid var(--line);border-radius:var(--r-pill);cursor:pointer;font-size:15px;color:var(--ink);font-weight:400}
+.seg input{position:absolute;opacity:0;pointer-events:none}
+.seg label:has(input:checked){background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.seg label:has(input:focus-visible){outline:2px solid var(--focus);outline-offset:3px}
+.seg label:has(input:disabled){opacity:.45;cursor:not-allowed}
+.summary{background:var(--surface);border-radius:var(--r-lg);padding:24px;position:sticky;top:24px}
+@media (max-width:900px){.summary{position:static}}
+.summary h3{font-size:20px;font-weight:500}
+.lines{list-style:none;margin:16px 0;padding:0}
+.lines li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;padding:12px 0;border-bottom:1px solid var(--line);font-size:15px}
+.lines li span:last-child{color:var(--ink);text-align:right}
+.lines small{display:block;color:var(--muted);font-size:13px}
+.total{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin:4px 0 4px}
+.total strong{font-size:30px;font-weight:500;color:var(--ink);letter-spacing:-.02em}
+.perguest{font-size:14px;color:var(--muted);margin-bottom:20px}
+.summary .btn{width:100%}
+.summary .alt a{white-space:nowrap}
+
+/* sections */
+.sec{padding-block:64px;border-top:1px solid var(--line)}
+.why{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
+@media (max-width:760px){.why{grid-template-columns:minmax(0,1fr)}}
+.why article{background:var(--bg-alt);border-radius:var(--r-md);padding:24px}
+.why .ico{width:56px;height:56px;border-radius:50%;background:var(--surface);display:grid;place-items:center;margin-bottom:16px}
+.why h3{font-size:20px;font-weight:500;margin-bottom:8px}
+
+.tablebox{overflow-x:auto;margin-top:24px;border:1px solid var(--line);border-radius:var(--r-md)}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:12px 16px;border-bottom:1px solid var(--line);vertical-align:top}
+thead th{background:var(--bg-alt);color:var(--ink);font-weight:500;font-size:14px}
+tbody th{color:var(--muted);font-weight:400;width:34%}
+tr:last-child td,tr:last-child th{border-bottom:0}
+td{color:var(--ink)}
+.compare td.me,.compare th.me{background:var(--teal-soft)}
+
+.split{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:40px}
+@media (max-width:900px){.split{grid-template-columns:minmax(0,1fr)}}
+.docs{list-style:none;margin:24px 0 0;padding:0}
+.docs li{border-bottom:1px solid var(--line)}
+.docs a{display:flex;justify-content:space-between;gap:12px;padding:16px 0;color:var(--ink);text-decoration:none;min-height:48px;align-items:center}
+.docs a:hover{color:var(--teal-text)}
+.docs span{color:var(--muted);font-size:14px}
+.box{background:var(--bg-alt);border-radius:var(--r-md);padding:20px;margin-top:24px}
+.box h3{font-size:18px;font-weight:500;margin-bottom:8px}
+
+.acc-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:28px}
+@media (max-width:1000px){.acc-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-md);padding:16px;display:flex;flex-direction:column;gap:8px;transition:box-shadow .2s ease,transform .2s ease}
+.card:hover{box-shadow:var(--shadow-card-hover);transform:translateY(-2px)}
+.card .pic{aspect-ratio:4/3;background:var(--bg-alt);border-radius:var(--r-sm);display:grid;place-items:center;color:var(--muted);font-size:13px;text-align:center;padding:8px;margin-bottom:8px}
+.card .pic img{width:52%}
+.card h3{font-size:16px;font-weight:500;line-height:1.3}
+.card .p{color:var(--ink);font-weight:500;margin-top:auto}
+.card .fit{font-size:13px;color:var(--muted)}
+.card button{appearance:none;margin-top:8px;min-height:44px;border-radius:var(--r-pill);border:1px solid var(--ink);background:none;color:var(--ink);font:500 13px var(--font);letter-spacing:.04em;text-transform:uppercase;cursor:pointer}
+.card button:hover{background:var(--ink);color:var(--bg)}
+.card button[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
+
+.faq{margin-top:24px;max-width:820px}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;padding:20px 0;color:var(--ink);font-size:17px;min-height:56px;align-items:center}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:22px;color:var(--muted);flex:none}
+.faq details[open] summary::after{content:"−"}
+.faq details p{padding-bottom:20px;max-width:68ch}
+
+.dark{background:linear-gradient(160deg,var(--grad-surface-start),var(--grad-surface-end));color:var(--on-dark);padding-block:64px}
+.dark h2{color:var(--on-dark)}
+.dark p{color:var(--on-dark-muted);margin-top:12px;max-width:56ch}
+.dark .acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.btn-on-dark{background:var(--paper-on-dark);color:var(--ink-on-paper)}
+.btn-on-dark:hover{background:var(--paper-on-dark-hover)}
+.btn-outline-dark{color:var(--paper-on-dark);box-shadow:inset 0 0 0 1px var(--line-on-dark);background:none}
+.btn-outline-dark:hover{background:var(--paper-on-dark);color:var(--ink-on-paper)}
+.dark :focus-visible{outline-color:var(--focus-on-dark)}
+
+.ftr{padding-block:40px;font-size:14px;color:var(--muted);border-top:1px solid var(--line)}
+.ftr .wrap{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between}
+
+/* sticky mobile bar */
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:15;background:var(--surface);border-top:1px solid var(--line);padding:12px max(16px,env(safe-area-inset-right,0px)) calc(12px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px));display:none;align-items:center;gap:12px;transform:translateY(110%);transition:transform .25s ease}
+.sticky.show{transform:none}
+.sticky .p{font-size:18px;font-weight:500;color:var(--ink);line-height:1.1}
+.sticky .p small{display:block;font-size:12px;color:var(--muted);font-weight:400}
+.sticky .btn{flex:1}
+@media (max-width:900px){.sticky{display:flex}body{padding-bottom:84px}}
+
+.toast{position:fixed;z-index:30;left:50%;bottom:calc(96px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:12px 20px;border-radius:var(--r-pill);font-size:15px;opacity:0;pointer-events:none;transition:opacity .2s ease;max-width:calc(100% - 32px)}
+.toast.show{opacity:1}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}}
+</style>
+
+<header class="hdr">
+  <div class="wrap">
+    <img class="logo" src="{{LOGO}}" alt="Whisper"><img class="logo logo-dark" src="{{LOGO_W}}" alt="Whisper">
+    <nav aria-label="Main">
+      <a href="#">Technology</a><a href="#">Solutions</a><a href="#">Shop</a><a href="#">About</a>
+    </nav>
+    <a class="basket" href="#" aria-label="Basket, 0 items" id="basketLink">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></svg>
+      <b id="basketCount">0</b>
+    </a>
+  </div>
+</header>
+
+<button class="notes-toggle" type="button" id="notesToggle" aria-pressed="false">Show template notes</button>
+
+<main id="top">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <ol><li><a href="#">Shop</a></li><li><a href="#">One-way radio guides</a></li><li><a href="#">Receivers</a></li><li aria-current="page">Whisper X</li></ol>
+    </nav>
+    <p class="note">Woo: breadcrumb from product categories (brief §2)</p>
+
+    <section class="pdp" aria-labelledby="ptitle">
+      <div class="gallery">
+        <p class="note">Woo: product gallery · photos still needed: on the ear, in a group, scale, video poster (TBC)</p>
+        <div class="stage" id="stage"><img src="{{IMG_X}}" alt="Whisper X receiver, black, with its blue light ring" id="stageImg"><span class="slot" id="stageNote" hidden></span></div>
+        <div class="thumbs" role="group" aria-label="Product photos">
+          <button type="button" aria-current="true" data-k="x" aria-label="Photo 1: Whisper X"><img src="{{IMG_X}}" alt=""></button>
+          <button type="button" data-k="ear" aria-label="Photo 2: worn on the ear">On the ear</button>
+          <button type="button" data-k="group" aria-label="Photo 3: with a group">In a group</button>
+          <button type="button" data-k="video" aria-label="Video: Whisper X in use">Video</button>
+        </div>
+      </div>
+
+      <div class="buy">
+        <h1 id="ptitle">Whisper X receiver</h1>
+        <p class="lead">Sits on the ear. No earphones, no cables, 35 hours a charge.</p>
+        <p class="note">Woo: title + short description (brief §6.2)</p>
+
+        <div class="facts" aria-label="Key facts">
+          <div><strong>35 h</strong><span>battery life</span></div>
+          <div><strong>26 g</strong><span>weight</span></div>
+          <div><strong>100 m</strong><span>range</span></div>
+          <div><strong>1 h</strong><span>to charge</span></div>
+        </div>
+        <p class="note">Woo: 4 key attributes, set per product</p>
+
+        <div class="price">
+          <span class="now">€90.00</span><span class="vat">incl. VAT</span><span class="sku">SKU RX/XS</span>
+        </div>
+        <p class="note">Woo: regular price (and sale price shown crossed out, if set) · SKU</p>
+
+        <fieldset class="modes">
+          <legend>What do you need?</legend>
+          <label class="mode"><input type="radio" name="mode" value="single" checked><strong>Receivers only</strong><span>Adding to a system you have</span></label>
+          <label class="mode"><input type="radio" name="mode" value="system"><strong>A complete system</strong><span>Receivers, transmitter, charging</span></label>
+        </fieldset>
+
+        <div id="singleBox">
+          <div class="needs" id="needs">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>
+            <p>Whisper X receives only. It works with any <strong>Infinity transmitter</strong>, and with Whisper Y in the same group. No transmitter yet? <button type="button" id="addTx">Add one for €130</button></p>
+          </div>
+          <p class="note">Woo: upsell (TX/INF) · copy from the “Compatible with” attribute</p>
+          <div class="row">
+            <div class="stepper"><button type="button" aria-label="One fewer" data-step="-1">−</button><input id="qty" type="text" inputmode="numeric" value="1" aria-label="Quantity"><button type="button" aria-label="One more" data-step="1">+</button></div>
+            <button class="btn btn-primary" type="button" id="addSingle">Add to basket <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+          </div>
+          <p class="alt" id="singleTotal" aria-live="polite">1 receiver: €90.00</p>
+        </div>
+
+        <div id="systemBox" hidden>
+          <p class="needs" style="display:block">Tell us your group size below and we’ll list everything you need, with the total.</p>
+          <a class="btn btn-primary" href="#build" style="width:100%">Build your system <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a>
+        </div>
+
+        <p class="paylater">Or pay in 3 interest-free instalments with PayPal on orders over €30 (TBC).</p>
+
+        <ul class="trust">
+          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"/><path d="M15 18h-6"/><path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.62l-3.48-4.35A1 1 0 0 0 17.52 8H14"/><circle cx="17" cy="18" r="2"/><circle cx="7" cy="18" r="2"/></svg><div>Ships within 24 h of payment<span>Delivery countries and costs: TBC</span></div></li>
+          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg><div>2-year warranty<span>Technical support for the product’s whole working life</span></div></li>
+          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg><div>14-day right of withdrawal<span><a href="#">How returns work</a> (wording TBC)</span></div></li>
+        </ul>
+        <div class="pay" aria-label="Accepted payments"><span>PayPal</span><span>Visa</span><span>Mastercard</span><span>Amex</span><span>Apple Pay</span><span>Google Pay</span></div>
+        <p class="note">Child theme: one shared trust block for every product (wording from Whisper, TBC)</p>
+      </div>
+    </section>
+  </div>
+
+  <section class="band" id="build" aria-labelledby="buildTitle">
+    <div class="wrap">
+      <h2 id="buildTitle">Build your system for <span class="hl">every guest</span></h2>
+      <p class="intro">One receiver per guest, a transmitter per guide, and somewhere to charge them. Change the numbers and the list updates.</p>
+      <p class="note">New: system builder. Needs a multi-product add to basket (Woo Product Bundles, a grouped product, or a small child theme function): site owner to confirm</p>
+      <div class="builder">
+        <div class="controls">
+          <div class="ctl">
+            <div><label for="guests">Guests</label><span class="hint">One receiver each</span></div>
+            <div class="stepper"><button type="button" aria-label="One fewer guest" data-target="guests" data-step="-1">−</button><input id="guests" type="text" inputmode="numeric" value="30"><button type="button" aria-label="One more guest" data-target="guests" data-step="1">+</button></div>
+          </div>
+          <div class="ctl">
+            <div><span class="lab" id="rxLab">Receiver</span><span class="hint">X and Y work together in one group</span></div>
+            <div class="seg" role="radiogroup" aria-labelledby="rxLab">
+              <label><input type="radio" name="rx" value="X" checked>Whisper X</label>
+              <label><input type="radio" name="rx" value="Y">Whisper Y</label>
+            </div>
+          </div>
+          <div class="ctl">
+            <div><label for="guides">Guides</label><span class="hint">One transmitter each</span></div>
+            <div class="stepper"><button type="button" aria-label="One fewer guide" data-target="guides" data-step="-1">−</button><input id="guides" type="text" inputmode="numeric" value="1"><button type="button" aria-label="One more guide" data-target="guides" data-step="1">+</button></div>
+          </div>
+          <div class="ctl">
+            <div><span class="lab" id="chLab">Charging</span><span class="hint" id="chHint">Each base or case holds 30 receivers</span></div>
+            <div class="seg" role="radiogroup" aria-labelledby="chLab">
+              <label><input type="radio" name="ch" value="base" checked>Charging base</label>
+              <label><input type="radio" name="ch" value="uv" id="chUv">UV-C case</label>
+              <label><input type="radio" name="ch" value="none">I have one</label>
+            </div>
+          </div>
+          <div class="ctl">
+            <div><span class="lab" id="exLab">Essentials</span><span class="hint">As in the Whisper kits: bag, cable, adapter, clip mic</span></div>
+            <div class="seg" role="radiogroup" aria-labelledby="exLab">
+              <label><input type="radio" name="ex" value="yes" checked>Include</label>
+              <label><input type="radio" name="ex" value="no">Leave out</label>
+            </div>
+          </div>
+        </div>
+
+        <aside class="summary" aria-labelledby="sumTitle">
+          <h3 id="sumTitle">Your system</h3>
+          <ul class="lines" id="lines" aria-live="polite"></ul>
+          <div class="total"><span>Total incl. VAT</span><strong id="total">€0</strong></div>
+          <p class="perguest" id="perGuest"></p>
+          <button class="btn btn-primary" type="button" id="addSystem">Add system to basket <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+          <p class="alt">Over 60 guests, or need approval first? <a href="#">Get a quote</a> or <a href="#">rent instead</a>.</p>
+          <p class="note">Prices from the price list. No volume discount is confirmed, so the total is the sum of the parts (TBC)</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" aria-labelledby="whyTitle">
+    <div class="wrap">
+      <h2 id="whyTitle">Made for long days with groups</h2>
+      <div class="why">
+        <article><div class="ico" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="url(#g)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="var(--grad-teal-start)"/><stop offset="1" stop-color="var(--grad-teal-end)"/></linearGradient></defs><path d="M3 14h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a9 9 0 0 1 18 0v7a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3"/></svg></div><h3>Nothing to plug in</h3><p>The earpiece is built in, so there are no earphones to hand out, untangle or replace.</p></article>
+        <article><div class="ico" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="url(#g)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 7h1a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2h-2"/><path d="M6 7H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h1"/><path d="m11 7-3 5h4l-3 5"/><line x1="22" x2="22" y1="11" y2="13"/></svg></div><h3>35 hours a charge</h3><p>Several days of tours between charges, and back to full in an hour on the magnetic base.</p></article>
+        <article><div class="ico" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="url(#g)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div><h3>Mix X and Y</h3><p>In-ear X for some guests, neck-worn Y with headphones for others: one transmitter reaches both.</p></article>
+      </div>
+      <p class="note">Child theme: 3 benefit cards (UI Kit FeatureCard) · per product, from the brief’s key points</p>
+    </div>
+  </section>
+
+  <section class="sec" aria-labelledby="cmpTitle">
+    <div class="wrap">
+      <h2 id="cmpTitle">X, Y or both?</h2>
+      <div class="tablebox">
+        <table class="compare">
+          <thead><tr><th scope="col"><span class="vh">Spec</span></th><th scope="col" class="me">Whisper X</th><th scope="col">Whisper Y</th><th scope="col">Infinity transmitter</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Worn</th><td class="me">On the ear</td><td>Around the neck, with headphones (3.5 mm)</td><td>By the guide, built-in or external mic</td></tr>
+            <tr><th scope="row">Battery life</th><td class="me">35 h</td><td>150 h</td><td>80 h</td></tr>
+            <tr><th scope="row">Charging</th><td class="me">Magnetic base, 1 h</td><td>USB-C, 4 h</td><td>USB-C, 1.5 h</td></tr>
+            <tr><th scope="row">Range</th><td class="me">100 m</td><td>100 m</td><td>100 m</td></tr>
+            <tr><th scope="row">Weight</th><td class="me">26 g</td><td>57 g</td><td>158 g</td></tr>
+            <tr><th scope="row">Price incl. VAT</th><td class="me">€90</td><td>€90</td><td>€130</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note">Shared block for the 3 Infinity products · the current product’s column is highlighted</p>
+    </div>
+  </section>
+
+  <section class="sec" aria-labelledby="specTitle">
+    <div class="wrap split">
+      <div>
+        <h2 id="specTitle">Specifications</h2>
+        <div class="tablebox">
+          <table>
+            <tbody>
+              <tr><th scope="row">Frequency</th><td>2400 to 2483 MHz, automatic channel switching</td></tr>
+              <tr><th scope="row">Protocol</th><td>Patented INFINITY, Near Field Pairing and NFC</td></tr>
+              <tr><th scope="row">Modulation</th><td>GFSK</td></tr>
+              <tr><th scope="row">Speaker</th><td>32 ohm, 20 Hz to 16 kHz</td></tr>
+              <tr><th scope="row">Battery</th><td>3.7 V, 460 mAh; up to 35 hours</td></tr>
+              <tr><th scope="row">Charging</th><td>Magnetic base, 1 hour; 5 V DC</td></tr>
+              <tr><th scope="row">Range</th><td>100 m</td></tr>
+              <tr><th scope="row">Communication</th><td>One-way</td></tr>
+              <tr><th scope="row">Weight</th><td>26 g</td></tr>
+              <tr><th scope="row">Certifications</th><td>CE, FCC, RoHS</td></tr>
+              <tr><th scope="row">Warranty</th><td>2 years; technical support for the product’s whole working life</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="note">Woo: attributes table (brief §6.2) · replaces the current, conflicting spec list</p>
+      </div>
+      <div>
+        <h2>Documents</h2>
+        <ul class="docs">
+          <li><a href="#">Datasheet <span>PDF, link to come</span></a></li>
+          <li><a href="#">User manual <span>PDF, link to come</span></a></li>
+          <li><a href="#">Declaration of conformity <span>PDF, link to come</span></a></li>
+        </ul>
+        <div class="box">
+          <h3>In the box</h3>
+          <p>1 Whisper X receiver. Full list TBC with Whisper, including whether a single charger comes with it.</p>
+        </div>
+        <p class="note">Woo: downloadable files (the old store had Technical info, User manual and FAQ)</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" aria-labelledby="accTitle">
+    <div class="wrap">
+      <h2 id="accTitle">Works with Whisper X</h2>
+      <div class="acc-grid" id="accGrid"></div>
+      <p class="note">Woo: cross-sells, filtered by the “Compatible with” attribute (brief §3.3)</p>
+    </div>
+  </section>
+
+  <section class="sec" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <h2 id="faqTitle">Questions before you buy</h2>
+      <div class="faq">
+        <details><summary>Do I need a transmitter?</summary><p>Yes, to talk to your group. Whisper X receives the guide’s voice from an Infinity transmitter (€130). If you already have one, the receivers work with it straight away.</p></details>
+        <details><summary>Can Whisper X and Whisper Y be used together?</summary><p>Yes. Both work with the same Infinity transmitter and can be mixed in one group.</p></details>
+        <details><summary>How do I charge one or two receivers?</summary><p>Whisper X charges on its magnetic base in about an hour. TBC with Whisper: whether a single charger comes in the box, or a base is needed.</p></details>
+        <details><summary>How many groups can use Whisper at once?</summary><p>The INFINITY protocol picks a free channel automatically, so several groups can work in the same place without interference.</p></details>
+        <details><summary>When will my order arrive?</summary><p>Orders ship within 24 hours of payment. Delivery times and costs by country: TBC.</p></details>
+        <details><summary>Can I rent instead of buying?</summary><p>Yes. Whisper rents complete systems for short or long periods. <a href="#">See rental</a>.</p></details>
+      </div>
+      <p class="note">Woo: FAQ tab · shared questions plus product-specific ones</p>
+    </div>
+  </section>
+
+  <section class="dark" aria-labelledby="talkTitle">
+    <div class="wrap">
+      <h2 id="talkTitle">Ordering for a venue or a whole fleet?</h2>
+      <p>Tell us your group sizes and we’ll send a quote, with an invoice for your company. Or rent a system for the season.</p>
+      <div class="acts"><a class="btn btn-on-dark" href="#">Get a quote</a><a class="btn btn-outline-dark" href="#">Rent a system</a></div>
+    </div>
+  </section>
+</main>
+
+<footer class="ftr"><div class="wrap"><span>Concept for review, not the live shop. Prices from the Whisper Infinity price list, incl. VAT.</span><a href="#">Right of withdrawal</a></div></footer>
+
+<div class="sticky" id="sticky" aria-hidden="true">
+  <div class="p" id="stickyPrice">€90.00<small>incl. VAT</small></div>
+  <button class="btn btn-primary" type="button" id="stickyBtn" tabindex="-1">Add to basket</button>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var P={RX_X:90,RX_Y:90,TX:130,BASE_X:350,BASE_Y:350,UV:490,BAG:35,USBC:5,ADAPT:6,MIC:15,LAN_TUBE:1.5,LAN_INF:1.8,LAN_PVC:1.5,NECK:29};
+  var eur=function(n){return '€'+n.toLocaleString('en-GB',{minimumFractionDigits:2,maximumFractionDigits:2})};
+  var $=function(s){return document.querySelector(s)};
+  var basket=0;
+  function toast(t){var el=$('#toast');el.textContent=t;el.classList.add('show');clearTimeout(toast.t);toast.t=setTimeout(function(){el.classList.remove('show')},2600)}
+  function addBasket(n,label){basket+=n;$('#basketCount').textContent=basket;$('#basketLink').setAttribute('aria-label','Basket, '+basket+' items');toast(label+' added to your basket')}
+  function clamp(v,min,max){v=parseInt(String(v).replace(/\D/g,''),10);if(isNaN(v))v=min;return Math.max(min,Math.min(max,v))}
+
+  // gallery
+  var stage=$('#stageImg'),note=$('#stageNote');
+  document.querySelectorAll('.thumbs button').forEach(function(b){b.addEventListener('click',function(){
+    document.querySelectorAll('.thumbs button').forEach(function(x){x.setAttribute('aria-current','false')});b.setAttribute('aria-current','true');
+    if(b.dataset.k==='x'){stage.hidden=false;note.hidden=true}else{stage.hidden=true;note.hidden=false;note.textContent=b.textContent.trim()+': photo to come'}
+  })});
+
+  // single
+  var qty=$('#qty');
+  function single(){var q=clamp(qty.value,1,500);qty.value=q;$('#singleTotal').textContent=q+(q===1?' receiver: ':' receivers: ')+eur(q*P.RX_X);if(mode()==='single')$('#stickyPrice').innerHTML=eur(q*P.RX_X)+'<small>incl. VAT</small>'}
+  document.querySelectorAll('[data-step]').forEach(function(b){b.addEventListener('click',function(){
+    var t=b.dataset.target?$('#'+b.dataset.target):qty;var min=t.id==='guides'?1:1,max=t.id==='guests'?500:(t.id==='guides'?20:500);
+    t.value=clamp((parseInt(t.value,10)||0)+parseInt(b.dataset.step,10),min,max);t.dispatchEvent(new Event('change'))})});
+  qty.addEventListener('change',single);qty.addEventListener('input',function(){if(qty.value)single()});
+  $('#addSingle').addEventListener('click',function(){var q=clamp(qty.value,1,500);addBasket(q,q===1?'1 Whisper X':q+' Whisper X')});
+  $('#addTx').addEventListener('click',function(){addBasket(1,'1 Infinity transmitter')});
+
+  // modes
+  function mode(){return document.querySelector('input[name=mode]:checked').value}
+  document.querySelectorAll('input[name=mode]').forEach(function(r){r.addEventListener('change',function(){
+    var s=mode()==='system';$('#singleBox').hidden=s;$('#systemBox').hidden=!s;$('#stickyBtn').textContent=s?'Build your system':'Add to basket';calc();single()})});
+
+  // builder
+  var guests=$('#guests'),guides=$('#guides');
+  function val(n){return document.querySelector('input[name='+n+']:checked').value}
+  var lastLines=[];
+  function calc(){
+    var g=clamp(guests.value,1,500);guests.value=g;var t=clamp(guides.value,1,20);guides.value=t;
+    var rx=val('rx'),ch=val('ch'),ex=val('ex');var uv=$('#chUv');
+    if(rx==='Y'){uv.disabled=true;if(ch==='uv'){document.querySelector('input[name=ch][value=base]').checked=true;ch='base'}$('#chHint').textContent='Each base holds 30 receivers. The UV-C case is for Whisper X'}
+    else{uv.disabled=false;$('#chHint').textContent='Each base or case holds 30 receivers'}
+    var L=[];
+    L.push({n:'Whisper '+rx+' receiver',sku:rx==='X'?'RX/XS':'RX/YS',q:g,p:rx==='X'?P.RX_X:P.RX_Y});
+    L.push({n:'Infinity transmitter',sku:'TX/INF',q:t,p:P.TX});
+    var units=Math.ceil(g/30);
+    if(ch==='base')L.push({n:'Charging base for Whisper '+rx+' (30)',sku:rx==='X'?'CH/RX/XS':'CH/RX/Y',q:units,p:P.BASE_X});
+    if(ch==='uv')L.push({n:'UV-C charging and sanitising case (30)',sku:'TK/UV/RX/XS',q:units,p:P.UV});
+    if(ex==='yes'){
+      L.push({n:'Travel Kit carry bag (60)',sku:'TKBAG',q:Math.ceil(g/60),p:P.BAG});
+      L.push({n:'Light Plus clip microphone',sku:'CLIPV4',q:t,p:P.MIC});
+      L.push({n:'USB Type-C cable',sku:'USBTYC',q:t,p:P.USBC});
+      L.push({n:'Dual USB adapter',sku:'CH/USB/DUAL-BLCK',q:t,p:P.ADAPT});
+    }
+    var tot=0,ul=$('#lines');ul.innerHTML='';
+    L.forEach(function(l){var s=l.q*l.p;tot+=s;var li=document.createElement('li');
+      li.innerHTML='<span>'+l.q+' × '+l.n+'<small>'+l.sku+' · '+eur(l.p)+' each</small></span><span>'+eur(s)+'</span>';ul.appendChild(li)});
+    $('#total').textContent=eur(tot);$('#perGuest').textContent=eur(tot/g)+' per guest, for '+g+(g===1?' guest':' guests');
+    lastLines=L;calc.total=tot;
+    if(mode()==='system')$('#stickyPrice').innerHTML=eur(tot)+'<small>system, incl. VAT</small>';
+  }
+  [guests,guides].forEach(function(i){i.addEventListener('change',calc);i.addEventListener('input',function(){if(i.value)calc()})});
+  document.querySelectorAll('input[name=rx],input[name=ch],input[name=ex]').forEach(function(r){r.addEventListener('change',calc)});
+  $('#addSystem').addEventListener('click',function(){var n=lastLines.reduce(function(a,l){return a+l.q},0);addBasket(n,'Your system ('+eur(calc.total)+')')});
+
+  // accessories
+  var acc=[{n:'Charging base for Whisper X',fit:'Holds 30 Whisper X',p:P.BASE_X,sku:'CH/RX/XS'},{n:'UV-C charging and sanitising case',fit:'Charges and sanitises 30 Whisper X in 3 minutes',p:P.UV,sku:'TK/UV/RX/XS'},{n:'Infinity transmitter',fit:'Talks to X and Y receivers',p:P.TX,sku:'TX/INF',img:'tx'},{n:'Travel Kit carry bag',fit:'Up to 60 receivers',p:P.BAG,sku:'TKBAG'},{n:'Tubular lanyard',fit:'Silicone, 2 mm',p:P.LAN_TUBE,sku:'LAN/RX/X-V1'},{n:'PVC lanyard with Whisper logo',fit:'10 mm, red logo',p:P.LAN_PVC,sku:'LN/RX/MN/PVC'},{n:'Silicone lanyard for TX and RX Infinity',fit:'10 mm, printed logo',p:P.LAN_INF,sku:'LAN/TX/INF'},{n:'Whisper Y receiver',fit:'Neck-worn, 150 h, same group as X',p:P.RX_Y,sku:'RX/YS',img:'y'}];
+  var g=$('#accGrid');
+  acc.forEach(function(a){var c=document.createElement('article');c.className='card';
+    var pic=a.img==='tx'?'<img src="{{IMG_TX}}" alt="">':a.img==='y'?'<img src="{{IMG_Y}}" alt="">':'Photo from the price list, to upload';
+    c.innerHTML='<div class="pic">'+pic+'</div><h3>'+a.n+'</h3><p class="fit">'+a.fit+'</p><p class="p">'+eur(a.p)+'</p><button type="button" aria-pressed="false" aria-label="Add '+a.n+' to basket">Add</button>';
+    c.querySelector('button').addEventListener('click',function(e){e.currentTarget.setAttribute('aria-pressed','true');e.currentTarget.textContent='Added';addBasket(1,a.n)});g.appendChild(c)});
+
+  // sticky bar on phones, once the buy box scrolls away
+  var sticky=$('#sticky');var io=new IntersectionObserver(function(es){es.forEach(function(e){var past=!e.isIntersecting&&e.boundingClientRect.top<0;var on=past&&window.innerWidth<=900;sticky.classList.toggle('show',on);sticky.setAttribute('aria-hidden',on?'false':'true');$('#stickyBtn').tabIndex=on?0:-1})});
+  io.observe($('#addSingle').closest('.row')||$('.buy .price'));
+  $('#stickyBtn').addEventListener('click',function(){if(mode()==='system'){location.hash='build';document.getElementById('build').scrollIntoView()}else $('#addSingle').click()});
+
+  // template notes
+  $('#notesToggle').addEventListener('click',function(e){var on=document.body.classList.toggle('notes');e.currentTarget.setAttribute('aria-pressed',on);e.currentTarget.textContent=on?'Hide template notes':'Show template notes'});
+
+  calc();single();
+})();
+</script>
