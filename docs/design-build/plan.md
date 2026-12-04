@@ -1,6 +1,6 @@
 # Design build plan: shop product page + system builder
 
-_Stage 2 of 3 (design thinking → **design build** → design review) · 5 Dec 2026 · Status: **approved by Dani 5 Dec 2026**_
+_Stage 2 of 3 (design thinking → **design build** → design review) · 5 Dec 2026 · Status: **approved by Dani 5 Dec 2026; built (see [`summary.md`](summary.md))**_
 
 **Inputs:**
 - [`../design-thinking/summary.md`](../design-thinking/summary.md), including Dani's feedback of 5 Dec;
@@ -23,13 +23,13 @@ _Stage 2 of 3 (design thinking → **design build** → design review) · 5 Dec 
 - **Navigation** copied from the live site (utility bar + main bar + dropdowns + "Get your Whisper" card).
 
 ## Screens and states, in order (phone first, then desktop)
-- [ ] **1. Product page: Whisper X (receiver)**
+- [x] **1. Product page: Whisper X (receiver)**
   - **States:** default; accordion open; added to basket (side basket open, with "Complete your system →"); on sale (crossed-out price); out of stock (TBC copy).
-- [ ] **2. System builder (step 2)**
+- [x] **2. System builder (step 2)**
   - **States:** empty, or started from Whisper X with 1 receiver; kit preset applied (e.g. 30 guests, X standard); over 60 receivers ("Get a quote" prompt).
-- [ ] **3. Side basket** (after "Add all to basket")
-- [ ] **4. Template check:** the product page as the **Infinity transmitter** and as one **accessory** (charging base), to prove the template.
-- [ ] **5. Header:** the live navigation, desktop open states (Technology dropdown, "Get your Whisper" card) and the mobile side menu.
+- [x] **3. Side basket** (after "Add all to basket")
+- [x] **4. Template check:** the product page as the **Infinity transmitter** and as one **accessory** (charging base), to prove the template.
+- [x] **5. Header:** the live navigation, desktop open states (Technology dropdown, "Get your Whisper" card) and the mobile side menu.
 
 **Breakpoints:** phone 390 px and desktop 1440 px. Tablet follows from the fluid layout and isn't designed separately (TBC).
 

@@ -1,0 +1,69 @@
+# Design build summary: shop product page + system builder
+
+_Stage 2 of 3 · 5 Dec 2026 · Status: **built, waiting for Dani's review**_
+
+**Claude Design canvas:** https://claude.ai/artifact/YPGJk3ZEvCXHS334QPjB8g (private until shared from its Share menu)
+
+Built on the [Whisper UI Kit](https://claude.ai/artifact/9Qg4axyQyZoYDvsheAM6wE), installed on the canvas, so the Theme menu shows the kit's colours and type. Light theme only; phone 390 px and desktop 1440 px. Screens for the client.
+
+## What's on the canvas
+
+| Row | Frames | States |
+|---|---|---|
+| **1 · Product page: Whisper X** | Desktop; phone | Default; specs accordion open (phone); on sale; out of stock; added to basket (desktop and phone, side basket open) |
+| **2 · System builder (step 2)** | Desktop ×2, phone ×2, side basket | Started from Whisper X (1 receiver); 30 guests on the Whisper X standard kit; over 60 guests (quote prompt, phone); all added to basket |
+| **3 · Template check** | Infinity transmitter (desktop); charging base for Whisper X (phone) | Same layout, fed by different product data |
+| **4 · Header** | Desktop closed, Technology open, "Get your Whisper" open; phone menu | Copied from whisper-system.net |
+
+The frames marked as interactive work in Play: quantity steppers, the gallery thumbnails, "Add to basket" (opens the side basket), "Add" in "Complete your system", the kit presets and guest/guide steppers in the builder, and "Add all to basket".
+
+## Design decisions (from Dani's feedback of 5 Dec)
+
+- **The product page is a shop page, and minimal.** Above the fold: gallery, name, one line, price incl. VAT, SKU, stock, four key facts, a "receives only" note, quantity and "Add to basket". Then one quiet link, "Need a whole system? Build it", and a single trust line (warranty, lifetime support, returns).
+- **Technical detail is in accordions** (the kit's Accordion): specifications, what's in the box, delivery and returns, warranty and support, documents, and one FAQ (mixing X and Y). Closed by default on desktop, as the kit says for product pages.
+- **"Goes well with"**: four compatible products in one row (two on phone), each with a small "Add".
+- **The system builder is its own step**, between the product page and the basket, with a 3-step indicator (Product → Your system → Basket and checkout):
+  - **"Start from a kit":** guests and guides steppers, and three kit presets (Whisper X standard, Whisper X with UV-C, Whisper Y). A preset fills the table, following the price list's kits: one base or case per 30 receivers, one bag per 60, and a clip mic, USB-C cable and dual adapter per transmitter.
+  - **"Mix and match":** all 15 products, grouped by shop category, each with unit price, quantity stepper and line total. Any line can be changed.
+  - **"Your system":** counts, live checks ("Add a transmitter: receivers need one to hear the guide"; "Charging for all 30 Whisper X"), total incl. VAT, price per guest, "Add all to basket", "Get a quote", "Rent instead".
+  - **Over 60 receivers:** an info alert offers a quote.
+  - **Check value:** 30 guests on Whisper X standard = €3,241.00 (€108.03 per guest), as in the concept.
+- **Side basket**: slides in after "Add to basket". For a single receiver it shows "Complete your system" (transmitter and charging base, one tap each, plus "Build the whole system"). After the builder it lists the whole system with the price per guest.
+- **Header**: the live nav as it is (Technology, Solutions, Sport Shop, About; "Get your Whisper" with Rent, Buy online, Custom order), built with the kit's Header.
+
+## Template: what changes per product
+
+The product page is one layout fed by product data (WooCommerce fields and attributes):
+
+| Block | Receiver | Transmitter | Accessory |
+|---|---|---|---|
+| Eyebrow | "Infinity™ receiver" | "Infinity™ transmitter" | Shop category |
+| Key facts (4) | Battery, weight, range, charge time | Band, range, receivers, charging | Capacity, charge time, contacts, fits |
+| Note | Receives only; needs a transmitter | Talks to X and Y; add receivers | "Fits Whisper X only" |
+| "Build it" link | Shown | Shown | Hidden |
+| Accordions | 6 | 5 | 4 |
+| Related row | "Goes well with" | "Microphones and power" | "Works with" |
+
+## Kit components used
+
+Header, Button (primary, secondary, ghost), IconButton, Icon, Badge, Accordion and Alert, mounted from the kit's bundle.
+
+**New patterns, proposed as kit additions** (built as canvas markup for now): ProductBuyBox (gallery + buy box), quantity stepper, shop product card, SystemBuilderTable (kit presets, rows, summary) and SideBasket.
+
+## Assumptions and TBC
+
+- **Copy:** drafted from the brief and price list. TBC items are marked on the screens: delivery times and costs, returns wording, box contents, transmitter and base specs, document links.
+- **Photos:** only cut-outs of Whisper X, Y and the transmitter exist; other tiles say "Photo TBC".
+- **Sale state:** the price (10% off) is an example only.
+- **Out of stock:** the "back in [date]" line and "ask us when it is back" are proposals.
+- **Nav:** copied exactly. One proposal: "Buy online" points to the shop home (`/whisper-store/`), because the live nav has no route to Whisper X, Y or the transmitter. The Black Friday promo is left out, because the offer has ended.
+- **Tokens:** the kit publishes `tokens.json` but no `tokens.css`, so the canvas carries a `tokens.css` written from `tokens.json` (light values).
+- **Side basket after the builder** shows the 30-guest system; in a real build it lists whatever the table holds.
+
+## Next steps (ranked)
+
+1. **Dani reviews the canvas:** what to keep, change or drop. Then share it with the client from the canvas's Share menu.
+2. **Whisper:** answer the TBC list above, and supply photos of the base, case, bag, microphones and lanyards.
+3. **Site owner:** confirm that one click can add a whole system to the WooCommerce basket (a plugin or a child theme function), and that a side basket is possible on BeTheme.
+4. **Dani:** decide whether the new patterns (buy box, stepper, product card, builder table, side basket) join the UI Kit.
+5. **`/design-review`:** accessibility and copy pass on the approved screens, then the hand-off notes for the site owner.
