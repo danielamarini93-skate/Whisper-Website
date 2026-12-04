@@ -73,3 +73,32 @@ Header, Button (primary, secondary, ghost), IconButton, Icon, Badge, Accordion a
 3. **Site owner:** confirm that one click can add a whole system to the WooCommerce basket (a plugin or a child theme function), and that a side basket is possible on BeTheme.
 4. **Dani:** decide whether the new patterns (buy box, stepper, product card, builder table, side basket) join the UI Kit.
 5. **`/design-review`:** accessibility and copy pass on the approved screens, then the hand-off notes for the site owner.
+
+## Update: the whole Infinity shop (4 Dec 2026)
+
+Built from the Whisper Infinity price list (PDF, IT) and checked against the live Technology page.
+
+- **Screens added:**
+  - shop home, desktop and phone (row 6);
+  - category with filter chips, desktop and phone, plus one filtered by "charging" (row 6);
+  - a desktop product page for all 15 products, plus phone pages for the transmitter and the clip mic (row 7);
+  - basket, checkout and order confirmed, desktop and phone (row 8).
+- **Images:** product cut-outs and dimension drawings taken from the PDF. They're low resolution, so Whisper needs to supply high-resolution files.
+- **Kits:** the PDF's 3 kits (page 12) are presets in the builder. For 30 guests and 1 guide, incl. VAT:
+  - Whisper X standard: €3,241.00;
+  - Whisper X with UV-C: €3,381.00;
+  - Whisper Y: €3,241.00.
+- **Coming soon:** Travel Kit bag Small (48 X / 44 Y) and Large (60 X / 66 Y). No price, with a "Notify me" button.
+- **Product page, changed after Dani's feedback:** no accordions.
+  - The buy box is on the right.
+  - Below it, a sticky in-page menu leads to full-width sections: Overview, Technical info (wide table with the drawing), Works with (compare table), cards for the box, delivery, warranty and support, Downloads, and FAQ.
+- **Matched to the live site (whisper-system.net):**
+  - spec tables follow `.specs-compare`: uppercase column heads, zebra rows with rounded ends, no borders;
+  - the FAQ uses the `mfn-toggle` +/− pattern, in two columns, with "Good to know. Frequently asked." as the heading;
+  - category cards follow the "Charging and carrying" cards.
+- **New fact from the live site:** one transmitter serves 100+ receivers.
+- **Conflicts, TBC with Whisper:**
+  - Whisper Y battery: 150 h in the price list, "up to 160 h" on the live site.
+  - Names: the live site uses X-Charge, X-Charge UV, Y-Charge, Transmitter Charge and Round Bag; the price list uses none of them.
+- **Checkout, TBC:** countries, courier options and costs, payment methods, Italian invoice fields (SDI / PEC), terms of sale. The names in the checkout are examples.
+- **Kit update to propose:** the "Accordion with rich content" proposal is withdrawn. The shop now needs two components instead: a sticky section nav and a FAQ toggle list.
