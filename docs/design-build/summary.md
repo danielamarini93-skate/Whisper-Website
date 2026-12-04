@@ -91,7 +91,9 @@ Built from the Whisper Infinity price list (PDF, IT) and checked against the liv
 - **Coming soon:** Travel Kit bag Small (48 X / 44 Y) and Large (60 X / 66 Y). No price, with a "Notify me" button.
 - **Product page, changed after Dani's feedback:** no accordions.
   - The buy box is on the right.
-  - Below it, a sticky in-page menu leads to full-width sections: Overview, Technical info (wide table with the drawing), Works with (compare table), cards for the box, delivery, warranty and support, Downloads, and FAQ.
+  - Below it, real tabs: Overview, Technical info (wide table with the drawing), Works with (compare table), In the box and delivery (cards), Downloads, FAQ.
+  - Only the chosen tab shows, so related products come up sooner.
+- **Product cards line up:** names take two lines, and the price and Add button are pinned to the bottom of each card.
 - **Matched to the live site (whisper-system.net):**
   - spec tables follow `.specs-compare`: uppercase column heads, zebra rows with rounded ends, no borders;
   - the FAQ uses the `mfn-toggle` +/− pattern, in two columns, with "Good to know. Frequently asked." as the heading;
@@ -101,4 +103,4 @@ Built from the Whisper Infinity price list (PDF, IT) and checked against the liv
   - Whisper Y battery: 150 h in the price list, "up to 160 h" on the live site.
   - Names: the live site uses X-Charge, X-Charge UV, Y-Charge, Transmitter Charge and Round Bag; the price list uses none of them.
 - **Checkout, TBC:** countries, courier options and costs, payment methods, Italian invoice fields (SDI / PEC), terms of sale. The names in the checkout are examples.
-- **Kit update to propose:** the "Accordion with rich content" proposal is withdrawn. The shop now needs two components instead: a sticky section nav and a FAQ toggle list.
+- **Kit update to propose:** the "Accordion with rich content" proposal is withdrawn. The shop now needs two components instead: Tabs and a FAQ toggle list.
