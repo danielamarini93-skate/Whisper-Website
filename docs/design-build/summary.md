@@ -109,3 +109,10 @@ Built from the Whisper Infinity price list (PDF, IT) and checked against the liv
   - Names: the live site uses X-Charge, X-Charge UV, Y-Charge, Transmitter Charge and Round Bag; the price list uses none of them.
 - **Checkout, TBC:** countries, courier options and costs, payment methods, Italian invoice fields (SDI / PEC), terms of sale. The names in the checkout are examples.
 - **Kit update to propose:** the "Accordion with rich content" proposal is withdrawn. The shop now needs two components instead: Tabs and a FAQ toggle list.
+- **Look: techy, elegant, less white.** This was Dani's feedback that the shop felt too clinical. Applied across all shop screens through `shop.css`; the UI Kit is unchanged.
+  - **Product images:** graphite stages (#2E2E2E → #050505) with a faint 32 px grid and a soft teal glow, instead of white-grey tiles.
+  - **Page:** a soft grey background (#F4F4F4) with white cards.
+  - **Bands:** dark bands on the shop home (categories, other ways to buy).
+  - **Drawings:** dimension drawings shown as white-line blueprints.
+  - **Kit update to propose:** a "dark product stage" tile.
+- **All products:** every product page uses the same component, so all 15 get the tabs, the spec table and Essentials.
