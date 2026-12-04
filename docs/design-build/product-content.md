@@ -12,7 +12,7 @@ The old store's sections are all kept, in the same order, as accordions under th
 | Technical info: this product | Yes | Yes | Yes | Yes |
 | Technical info: what it needs | Infinity transmitter | Whisper X and Y receivers | No | No |
 | What's in the box | Yes (TBC) | Yes (TBC) | Yes (TBC) | No |
-| User manual | Yes (links TBC) | Yes (links TBC) | Yes (links TBC) | No |
+| User manual (PDF download) | Yes (files TBC) | Yes (files TBC) | Yes (files TBC) | No |
 | Delivery, returns and warranty | Yes | Yes | Yes | Yes |
 | FAQ | Yes | Yes | No | No |
 

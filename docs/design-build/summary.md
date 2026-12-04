@@ -21,7 +21,7 @@ The frames marked as interactive work in Play: quantity steppers, the gallery th
 ## Design decisions (from Dani's feedback of 5 Dec)
 
 - **The product page is a shop page, and minimal.** Above the fold: gallery, name, one line, price incl. VAT, SKU, stock, four key facts, a "receives only" note, quantity and "Add to basket". Then one quiet link, "Need a whole system? Build it", and a single trust line (warranty, lifetime support, returns).
-- **Technical detail is in accordions** (the kit's Accordion), keeping every section of the old store: Description, Technical info for this product, Technical info for what it needs (the transmitter on a receiver page, the receivers on the transmitter page), What's in the box, User manual, Delivery, returns and warranty, and FAQ. Closed by default on desktop, as the kit says for product pages.
+- **Technical detail is in accordions** (the kit's Accordion), keeping every section of the old store: Description, Technical info for this product, Technical info for what it needs (the transmitter on a receiver page, the receivers on the transmitter page), What's in the box, User manual, Delivery, returns and warranty, and FAQ. Closed by default on desktop, as the kit says for product pages. Inside the panels, content is laid out as real tables, not lines of text: specs grouped into Radio, Audio, Battery and charging, Size and weight, Warranty and support; an X / Y / transmitter compare table with the current product highlighted; What's in the box and Delivery as two-column tables; the user manual as download rows (PDF, size, Download).
 - **All 15 products have their full specs**, from the e-commerce brief (sections 6–9). The English content is in [`product-content.md`](product-content.md), and the canvas reads the same data.
 - **"Goes well with"**: four compatible products in one row (two on phone), each with a small "Add".
 - **The system builder is its own step**, between the product page and the basket, with a 3-step indicator (Product → Your system → Basket and checkout):
@@ -52,9 +52,13 @@ Header, Button (primary, secondary, ghost), IconButton, Icon, Badge, Accordion a
 
 **New patterns, proposed as kit additions** (built as canvas markup for now): ProductBuyBox (gallery + buy box), quantity stepper, shop product card, SystemBuilderTable (kit presets, rows, summary) and SideBasket.
 
+## Kit update to propose
+
+- **Accordion with rich content:** the kit's Accordion only takes plain-text answers. The shop panels need tables and download rows, so they are built from the kit's accordion classes (`wh-acc`, `wh-acc__item`, `wh-acc__btn`, `wh-acc__panel`). Proposal: let the kit Accordion take any content in a panel.
+
 ## Assumptions and TBC
 
-- **Copy:** translated from the e-commerce brief and price list. TBC items are marked on the screens: delivery times and costs, returns wording, box contents, manual links, and how many receivers one transmitter serves.
+- **Copy:** translated from the e-commerce brief and price list. TBC items are marked on the screens: delivery times and costs, returns wording, box contents, the manual PDF files (the download rows link to placeholders), and how many receivers one transmitter serves.
 - **Photos:** only cut-outs of Whisper X, Y and the transmitter exist; other tiles say "Photo TBC".
 - **Sale state:** the price (10% off) is an example only.
 - **Out of stock:** the "back in [date]" line and "ask us when it is back" are proposals.
