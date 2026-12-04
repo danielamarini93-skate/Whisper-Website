@@ -1,6 +1,6 @@
 # Design thinking plan: shop product page
 
-_Stage 1 of 3 (design thinking → design build → design review) · Started 4 Dec 2026 · Status: approved by Dani 4 Dec 2026 (prices incl. VAT; other questions TBC); in progress_
+_Stage 1 of 3 (design thinking → design build → design review) · Started 4 Dec 2026 · Status: approved by Dani 4 Dec 2026 (prices incl. VAT; other questions TBC); research and concept done; waiting for Dani's concept review_
 
 ## What we're designing
 
@@ -29,8 +29,8 @@ Each step lists what it produces and where it's saved.
 - [x] **5. Mobbin research** (web): product detail pages for hardware, bundles and quantity or volume pricing, and accessory cross-sell. Picks aren't saved to a Mobbin collection unless Dani asks. Saved to `docs/design-thinking/mobbin.md`.
 - [x] **6. Proto-personas:** 3, not based on real research, with what to check listed. Saved to `docs/design-thinking/personas.md`.
 - [x] **7. Strategy:** `docs/design-thinking/strategy.md` (dani-studio template).
-- [ ] **8. Summary:** `docs/design-thinking/summary.md`. It covers the problem, the key insights, the direction and what the concept shows.
-- [ ] **9. Quick HTML concept:** the Whisper X page as the template, mobile first, in UI Kit style. Published as an artifact; source in `docs/design-thinking/concept/`.
+- [x] **8. Summary:** `docs/design-thinking/summary.md`. It covers the problem, the key insights, the direction and what the concept shows.
+- [x] **9. Quick HTML concept:** the Whisper X page as the template, mobile first, in UI Kit style. Published as an artifact; source in `docs/design-thinking/concept/`.
 - [ ] **10. Hand-over:** update `CLAUDE.md`, open a PR, and give a ranked next-steps list. The next step is Dani's concept review, then `/design-build` in Claude Design.
 
 ## Research choices (approved)
