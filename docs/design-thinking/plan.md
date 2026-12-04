@@ -1,6 +1,6 @@
 # Design thinking plan: shop product page
 
-_Stage 1 of 3 (design thinking → design build → design review) · Started 4 Dec 2026 · Status: approved by Dani 4 Dec 2026 (prices incl. VAT; other questions TBC); research and concept done; waiting for Dani's concept review_
+_Stage 1 of 3 (design thinking → design build → design review) · Started 4 Dec 2026 · Status: approved by Dani 4 Dec 2026 (prices incl. VAT; other questions TBC); done; Dani reviewed the concept on 5 Dec 2026 (feedback in summary.md)_
 
 ## What we're designing
 
@@ -31,7 +31,7 @@ Each step lists what it produces and where it's saved.
 - [x] **7. Strategy:** `docs/design-thinking/strategy.md` (dani-studio template).
 - [x] **8. Summary:** `docs/design-thinking/summary.md`. It covers the problem, the key insights, the direction and what the concept shows.
 - [x] **9. Quick HTML concept:** the Whisper X page as the template, mobile first, in UI Kit style. Published as an artifact; source in `docs/design-thinking/concept/`.
-- [ ] **10. Hand-over:** update `CLAUDE.md`, open a PR, and give a ranked next-steps list. The next step is Dani's concept review, then `/design-build` in Claude Design.
+- [x] **10. Hand-over:** update `CLAUDE.md`, open a PR, and give a ranked next-steps list. The next step is Dani's concept review, then `/design-build` in Claude Design.
 
 ## Research choices (approved)
 

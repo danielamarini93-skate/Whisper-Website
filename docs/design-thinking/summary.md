@@ -69,3 +69,9 @@ Dani to decide: keep the kit rule, or change the kit to sentence-case buttons.
 3. **Whisper:** answer the TBC list above.
 4. **Site owner:** confirm the multi-product add to basket, or pick a plugin.
 5. **`/design-build`:** the real screens in Claude Design, on the UI Kit. Mobile and desktop, for a receiver, the transmitter and one accessory.
+
+## Dani's feedback on the concept (5 Dec 2026)
+- **Keep "Build your system", but not on the product page.** It becomes its own step between the product page and the basket, or step 2 of the shop: a table where you mix and match products and kits.
+- **The product page becomes more of a shop page and more minimal.** Technical detail goes into accordions; the buying experience should feel seamless.
+- **Navigation:** copy it from the live site (whisper-system.net). The current menu is recorded in `docs/design-build/live-nav.md`.
+- **Next:** `/design-build`.
