@@ -52,7 +52,7 @@ Full detail: [`docs/PROJECT-BRIEF.md`](docs/PROJECT-BRIEF.md) and the UI Kit's b
   - prices incl. VAT, from the price list in `docs/design-thinking/inputs/`;
   - design thinking done; concept: https://claude.ai/artifact/PGUhTzjrTKZMvtJk63A5eN;
   - design build done: Claude Design canvas https://claude.ai/artifact/YPGJk3ZEvCXHS334QPjB8g (product page, system builder step, side basket, template checks, header; phone + desktop, light only). See `docs/design-build/summary.md`;
-  - **scope widened (Sara, 6 Dec):** X and Y are for sale and rent; sport (WS2, Mini Sport and accessories, from the live shop) is sale only. Questions for Sara are in `docs/design-build/shop-scope.md`;
+  - **scope widened (Sara, 6 Dec):** X and Y are for sale and rent; sport (WS2, Mini Sport and accessories, from the live shop) is sale only. Questions for Sara are in `docs/design-build/shop-scope.md`, and the 20 sport products (prices, specs, what's in the box) in `docs/design-build/sport-products.md`. Sport accessories are all different from the Infinity ones;
   - next: Sara's answers, then plan the rent flow and the sport area; Dani's review of the canvas, then `/design-review`.
 
   The dev page's €459 price is a mistake: Whisper X is €90.

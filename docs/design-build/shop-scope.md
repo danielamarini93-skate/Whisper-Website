@@ -62,15 +62,15 @@ Rent today is a quote request, not a shop flow: the `/rent/` page has a form wit
 1. **Rent in the shop:** should people rent X and Y online (choose dates, see a price, pay), or is "Rent" a quote request like the `/rent/` form today?
 2. **Rent prices:** if rent is online, what are the prices (per day, per tour, long rent; per device or per kit) and is there a deposit?
 3. **Rent what:** single devices, ready-made kits, or both?
-4. **Sport product data:** is there a price list and product sheets (specs, images, what's in the box) for WS2 and Mini Sport, like the Infinity one?
-5. **Promo prices:** should we design with the list price (the Black Friday promo is temporary)? Should the shop show sale prices as a feature?
+4. ~~**Sport product data:**~~ **Answered (Sara, 6 Dec):** take prices from the live shop. Each live product page also has specs, a description, what's in the box and photos: all copied into [`sport-products.md`](sport-products.md).
+5. **Promo prices** (still open; we design with list prices meanwhile): should we design with the list price (the Black Friday promo is temporary)? Should the shop show sale prices as a feature?
 6. **"Mini visualizzazione":** does it mean the small thumbnails on the live shop, or something else?
-7. **Shared accessories:** are the sport microphones (Clip Light Plus, Neck Light) and cables different from the Infinity ones (Clip Microphone, Neck Microphone, USB-C cable)?
-8. **Kits:** the WS2 and Mini Sport promo kits say "from": what are the options?
+7. ~~**Shared accessories:**~~ **Answered (Sara, 6 Dec):** the microphones and all the accessories are different from the Infinity ones. Sport and Infinity accessories stay separate.
+8. ~~**Kits:**~~ **Answered from the live shop:** each kit is 1 transmitter + 1, 2, 3, 4, 5, 6 or 10 receivers (WS2 €285 to €1,527; Mini Sport €250 to €1,322, list prices).
 
 ## Design impact (to plan once the answers are in)
 
 - **Shop home and categories:** two areas, Infinity and Sport, each with its own categories.
 - **Product page:** a Buy / Rent choice on X and Y products (and the builder), and a "Buy only" sport version.
 - **Rent flow:** depends on question 1. Either a date picker and price in the basket, or a short quote form that goes from the product page to the sales team.
-- **Sport product pages:** about 20 more products, built on the same template as the Infinity ones.
+- **Sport product pages:** 20 more products: 10 WS2 (kit and charging case included), 7 Mini Sport (kit included) and 3 sold for both (USB charger, Mini USB cable, belt clip), built on the same template as the Infinity ones. Kits as a "how many receivers" choice (1 to 6 or 10).
