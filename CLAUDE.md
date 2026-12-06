@@ -5,7 +5,7 @@ How Dani works (process, principles, GitHub routine) lives in the `dani-studio` 
 ## The client
 
 - **JustListen Technology Ltd**, brand **Whisper**: wireless radio guide systems for tour guides, museums, events, education and sport (Whisper Active). "We invented the radio guide in 1999."
-- **Where they're based:** TBC. The brief says Malta (JustListen Technology Ltd, Malta), but site copy says "engineered in Italy". Confirm with the client.
+- **Where they're based:** Malta (confirmed by Dani, 6 Dec 2026). JustListen Technology Ltd, St Julian's, Malta, VAT MT19257407. The site copy's "engineered in Italy" line is TBC: keep it only if the client confirms it.
 - **Live site:** [whisper-system.net](https://whisper-system.net/), on WordPress + **BeTheme** (BeBuilder, header, mega menu and side menu templates), WPML (EN/IT), Contact Form 7, the Readabler accessibility plugin and WooCommerce.
 - **What Dani does:** design only. Pages are designed as Claude artifacts, and Dani supplies the UI Kit and the BeTheme child theme.
 - **Who owns the site:** someone else (TBC: name and role) owns the live site and any staging copy, and does the WordPress work. Dani doesn't install, configure or test anything on the site. Hand-offs go to the site owner: the child theme zip, the UI Kit's **WordPress + BeTheme** section and a list of what to check.
