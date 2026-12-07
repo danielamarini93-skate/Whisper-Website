@@ -135,3 +135,11 @@ Built from the Whisper Infinity price list (PDF, IT) and checked against the liv
   - hover: the card lifts, its border goes dark, the photo zooms slightly and the arrow moves;
   - in the shop, Buy online is the current card: a teal border, a "You're in the shop" badge, `aria-current="page"`, and its action reads "Shop home";
   - on the canvas: "Get your Whisper open" (in the shop) and "Rent hovered" artboards in row 4; the header has two Tweaks, `current` (shop / none) and `hoverCard`.
+- **Product page layout (Dani, 7 Dec 2026):** on desktop the images scroll on the left and the buy box on the right stays in view (sticky). The images sit in a grid: one large, then pairs, and a last single image goes wide (16:10). On phone nothing changes: one large image with thumbnails, then the buy box. The desktop product boards are 3,400 to 3,500px tall now; the row below moved down 200px.
+- **Better photos (Dani, 7 Dec 2026):** detail crops from the live site's high-resolution photos, with no text in the crop:
+  - Whisper X: the X worn on the ear (close-up), and a cruise tour group wearing X;
+  - Whisper Y: Y worn around the neck with an earphone, and a museum group wearing Y;
+  - Infinity transmitter: the transmitter with Y and X (studio shot);
+  - Get your Whisper cards: Rent, the cruise group; Buy online, Y and the transmitter glowing; Custom order, the museum group.
+  - The "Photo TBC" placeholders on the X and Y pages are gone. Source photos: `ragazzo-con-WhisperX`, `ADV_COMPOSIT_web`, `XYK_V2-web`, `crociere`, `enhanced_museum` (whisper-system.net uploads).
+- **Buttons, in the UI Kit too (7 Dec 2026):** the kit now has the black → #0C3134 → #1A4F53 primary gradient (new token `grad-btn-mid`) and outline hovers that stay outlines (`tint-hover` #EEF4F4 and `tint-active` #E1EBEB on light, 10% white on dark). The child theme's `whisper-kit.css` is regenerated, `betheme-adapter.css` matches, and `WHISPER_KIT_VERSION` is 1.0.1.
