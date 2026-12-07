@@ -69,7 +69,17 @@ Header, Button (primary, secondary, ghost), IconButton, Icon, Badge, Accordion a
   - the Whisper Active links (WS2, Mini) point to the shop home until the Whisper Active area is designed;
   - the basket icon goes to the basket;
   - below 1100px wide the header switches to the phone layout (logo and menu button), so the nav never collides with the button. TBC: the live site's own breakpoint.
-  - The dropdown's hover colour is the live light teal, which is below 4.5:1 on white. Flag for later.
+  - for accessibility, the live light-teal hover and the teal-filled open button are not copied (both below 4.5:1). See the CTA and link rule below.
+- **One rule for every CTA and link (Dani, 7 Dec 2026: "CTA and links need to follow the same logic all the time"):**
+  - buttons: pill, 13px uppercase label, trailing arrow, and the arrow is always the colour of the label;
+  - primary: dark gradient, white label; hover and open: black;
+  - secondary on light grounds: dark outline, dark label; hover fills dark, white label;
+  - outline on dark: white outline, white label; hover fills white, dark label;
+  - teal fill: the hero CTA only;
+  - text links inside page content: teal #0A6E71 (6:1 on white), underlined; hover dark;
+  - nav and menu links: black or grey text; hover and open add an underline, never a colour change alone;
+  - focus: the teal ring everywhere.
+  - **Bug fixed:** the shop stylesheet coloured every link in a page teal, and that beat the kit's button colours, so buttons that are links ("Shop all products", "Go to checkout") had teal labels on dark. The teal now applies only to plain text links inside the page content.
 - **Live prototype:** a separate Claude Design canvas, https://claude.ai/artifact/2GnzxQx76LoXczP1k5wPfb. It opens on the shop home, full window, and every link moves between the real pages: shop home, category, all 15 product pages, the builder, basket, checkout and order confirmed. Pages are fluid, so the same link works on a phone. It is a copy: changes made on the design canvas must be copied to it.
 - **Tokens:** the kit publishes `tokens.json` but no `tokens.css`, so the canvas carries a `tokens.css` written from `tokens.json` (light values).
 - **Side basket after the builder** shows the 30-guest system; in a real build it lists whatever the table holds.
