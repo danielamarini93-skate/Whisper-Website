@@ -11,7 +11,7 @@ Dani's question was whether the new shop needs everything on the live shop, only
 
 | Area | Products | Buy | Rent |
 |---|---|---|---|
-| **Infinity** (tourism, museums, events, education) | Whisper X, Y, Transmitter, chargers, accessories: the 15 products in the Infinity price list | Yes | Yes |
+| **Infinity** (tourism, museums, events, education) | Whisper X, Y, Transmitter, chargers, accessories: the 15 products in the Infinity price list | Yes | Form only for now (`/rent/`); online rent later |
 | **Sport** | WS2 (two-way), Mini Sport (one-way) and their accessories, from the live shop | Yes | No, sale only |
 
 "Ma non così con mini visualizzazione": our reading is that the sport products shouldn't be shown the way the live shop shows them (a plain list with small thumbnails). They should get the new design: proper cards and product pages. **TBC with Sara.**
@@ -59,9 +59,9 @@ Rent today is a quote request, not a shop flow: the `/rent/` page has a form wit
 
 ## Open questions for Sara
 
-1. **Rent in the shop:** should people rent X and Y online (choose dates, see a price, pay), or is "Rent" a quote request like the `/rent/` form today?
-2. **Rent prices:** if rent is online, what are the prices (per day, per tour, long rent; per device or per kit) and is there a deposit?
-3. **Rent what:** single devices, ready-made kits, or both?
+1. ~~**Rent in the shop:**~~ **Answered (Sara, 7 Dec):** for now rent stays a request through the form, as on `/rent/` today. Online rent through the shop will come later. **The new shop is sale only for now.**
+2. ~~**Rent prices:**~~ Not needed until online rent is planned.
+3. ~~**Rent what:**~~ Not needed until online rent is planned.
 4. ~~**Sport product data:**~~ **Answered (Sara, 6 Dec):** take prices from the live shop. Each live product page also has specs, a description, what's in the box and photos: all copied into [`sport-products.md`](sport-products.md).
 5. **Promo prices** (still open; we design with list prices meanwhile): should we design with the list price (the Black Friday promo is temporary)? Should the shop show sale prices as a feature?
 6. **"Mini visualizzazione":** does it mean the small thumbnails on the live shop, or something else?
@@ -71,6 +71,6 @@ Rent today is a quote request, not a shop flow: the `/rent/` page has a form wit
 ## Design impact (to plan once the answers are in)
 
 - **Shop home and categories:** two areas, Infinity and Sport, each with its own categories.
-- **Product page:** a Buy / Rent choice on X and Y products (and the builder), and a "Buy only" sport version.
-- **Rent flow:** depends on question 1. Either a date picker and price in the basket, or a short quote form that goes from the product page to the sales team.
+- **Product page:** sale only on every product. X, Y and the Infinity kits get a small "Want to rent instead? Request a quote" link to the rent form, not a Buy / Rent choice. Leave room in the layout for a Buy / Rent choice later.
+- **Rent flow:** none in the shop for now. Online rent is a later phase (dates, price, basket); plan it when Sara has rent prices.
 - **Sport product pages:** 20 more products: 10 WS2 (kit and charging case included), 7 Mini Sport (kit included) and 3 sold for both (USB charger, Mini USB cable, belt clip), built on the same template as the Infinity ones. Kits as a "how many receivers" choice (1 to 6 or 10).
