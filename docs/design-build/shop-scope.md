@@ -5,6 +5,8 @@ Source: Sara (Whisper, head of marketing), in a chat with Dani on 6 Dec 2026. He
 > nel nuovo ci sarà la Ws2/ mini sport e accessori (ma nn così con mini visualizzazione) per appunto Sport — solo vendita.
 > Per le altre categorie x e y — vendita e rent.
 
+**Name:** the sport range is now called **Whisper Active** (Dani, 7 Dec 2026). The shop area and its categories use that name, not "Sport". Quotes and live-shop names below are left as they were.
+
 Dani's question was whether the new shop needs everything on the live shop, only the Infinity price list Alessio shared, or both. **Answer: both.**
 
 ## What this means
@@ -12,13 +14,13 @@ Dani's question was whether the new shop needs everything on the live shop, only
 | Area | Products | Buy | Rent |
 |---|---|---|---|
 | **Infinity** (tourism, museums, events, education) | Whisper X, Y, Transmitter, chargers, accessories: the 15 products in the Infinity price list | Yes | Form only for now (`/rent/`); online rent later |
-| **Sport** | WS2 (two-way), Mini Sport (one-way) and their accessories, from the live shop | Yes | No, sale only |
+| **Whisper Active** | WS2 (two-way), Mini Sport (one-way) and their accessories, from the live shop | Yes | No, sale only |
 
-"Ma non così con mini visualizzazione": our reading is that the sport products shouldn't be shown the way the live shop shows them (a plain list with small thumbnails). They should get the new design: proper cards and product pages. **TBC with Sara.**
+"Ma non così con mini visualizzazione": our reading is that the Whisper Active products shouldn't be shown the way the live shop shows them (a plain list with small thumbnails). They should get the new design: proper cards and product pages. **TBC with Sara.**
 
 ## What the live shop sells today (checked 6 Dec 2026)
 
-The live WooCommerce shop (`/whisper-store/`) only sells sport products, in two categories. Prices incl. VAT. The struck-through list price is shown first; most items are on a Black Friday promo.
+The live WooCommerce shop (`/whisper-store/`) only sells Whisper Active (sport) products, in two categories. Prices incl. VAT. The struck-through list price is shown first; most items are on a Black Friday promo.
 
 **WS2 Bidirectional** (`?product_cat=bidirectional`)
 
@@ -62,15 +64,15 @@ Rent today is a quote request, not a shop flow: the `/rent/` page has a form wit
 1. ~~**Rent in the shop:**~~ **Answered (Sara, 7 Dec):** for now rent stays a request through the form, as on `/rent/` today. Online rent through the shop will come later. **The new shop is sale only for now.**
 2. ~~**Rent prices:**~~ Not needed until online rent is planned.
 3. ~~**Rent what:**~~ Not needed until online rent is planned.
-4. ~~**Sport product data:**~~ **Answered (Sara, 6 Dec):** take prices from the live shop. Each live product page also has specs, a description, what's in the box and photos: all copied into [`sport-products.md`](sport-products.md).
+4. ~~**Whisper Active product data:**~~ **Answered (Sara, 6 Dec):** take prices from the live shop. Each live product page also has specs, a description, what's in the box and photos: all copied into [`whisper-active-products.md`](whisper-active-products.md).
 5. **Promo prices** (still open; we design with list prices meanwhile): should we design with the list price (the Black Friday promo is temporary)? Should the shop show sale prices as a feature?
 6. **"Mini visualizzazione":** does it mean the small thumbnails on the live shop, or something else?
-7. ~~**Shared accessories:**~~ **Answered (Sara, 6 Dec):** the microphones and all the accessories are different from the Infinity ones. Sport and Infinity accessories stay separate.
+7. ~~**Shared accessories:**~~ **Answered (Sara, 6 Dec):** the microphones and all the accessories are different from the Infinity ones. Whisper Active and Infinity accessories stay separate.
 8. ~~**Kits:**~~ **Answered from the live shop:** each kit is 1 transmitter + 1, 2, 3, 4, 5, 6 or 10 receivers (WS2 €285 to €1,527; Mini Sport €250 to €1,322, list prices).
 
 ## Design impact (to plan once the answers are in)
 
-- **Shop home and categories:** two areas, Infinity and Sport, each with its own categories.
+- **Shop home and categories:** two areas, Infinity and Whisper Active, each with its own categories.
 - **Product page:** sale only on every product. X, Y and the Infinity kits get a small "Want to rent instead? Request a quote" link to the rent form, not a Buy / Rent choice. Leave room in the layout for a Buy / Rent choice later.
 - **Rent flow:** none in the shop for now. Online rent is a later phase (dates, price, basket); plan it when Sara has rent prices.
-- **Sport product pages:** 20 more products: 10 WS2 (kit and charging case included), 7 Mini Sport (kit included) and 3 sold for both (USB charger, Mini USB cable, belt clip), built on the same template as the Infinity ones. Kits as a "how many receivers" choice (1 to 6 or 10).
+- **Whisper Active product pages:** 20 more products: 10 WS2 (kit and charging case included), 7 Mini Sport (kit included) and 3 sold for both (USB charger, Mini USB cable, belt clip), built on the same template as the Infinity ones. Kits as a "how many receivers" choice (1 to 6 or 10).

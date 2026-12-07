@@ -1,9 +1,10 @@
-# Sport products (from the live shop)
+# Whisper Active products (from the live shop)
 
-Copied from the live WooCommerce shop on 6 Dec 2026 (`whisper-system.net/whisper-store/`, categories WS2 Bidirectional and Mini Sport Unidirectional). Sara confirmed that the new shop takes its sport prices from there, and that the sport accessories are all different from the Infinity ones.
+Copied from the live WooCommerce shop on 6 Dec 2026 (`whisper-system.net/whisper-store/`, categories WS2 Bidirectional and Mini Sport Unidirectional). **Whisper Active** is the new name of the sport range: on the new site it replaces "Sport" as the name of this shop area. Sara confirmed that the new shop takes its Whisper Active prices from the live shop, and that the Whisper Active accessories are all different from the Infinity ones.
 
-- **Sale only:** no rent for sport.
+- **Sale only:** no rent for Whisper Active.
 - **Prices:** incl. VAT. "List" is the regular price; "promo" is the Black Friday price shown on 6 Dec, which is temporary.
+- **Product names:** kept as on the live shop for now (WS2, Mini Sport). Whether products such as "Mini Sport" are renamed too is TBC.
 - **Text:** specs and descriptions are as published, not yet edited. They need a UK English, plain-language pass before they go on the new pages.
 - **Photos:** every product has photos on the live shop (in `wp-content/uploads/2020/09/`).
 

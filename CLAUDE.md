@@ -4,7 +4,7 @@ How Dani works (process, principles, GitHub routine) lives in the `dani-studio` 
 
 ## The client
 
-- **JustListen Technology Ltd**, brand **Whisper**: wireless radio guide systems for tour guides, museums, events, education and sport (Whisper Active). "We invented the radio guide in 1999."
+- **JustListen Technology Ltd**, brand **Whisper**: wireless radio guide systems for tour guides, museums, events, education and sport. The sport range is branded **Whisper Active** (it replaces "Sport" as a name, Dani, 7 Dec 2026). "We invented the radio guide in 1999."
 - **Where they're based:** Malta (confirmed by Dani, 6 Dec 2026). JustListen Technology Ltd, St Julian's, Malta, VAT MT19257407. The site copy's "engineered in Italy" line is TBC: keep it only if the client confirms it.
 - **Live site:** [whisper-system.net](https://whisper-system.net/), on WordPress + **BeTheme** (BeBuilder, header, mega menu and side menu templates), WPML (EN/IT), Contact Form 7, the Readabler accessibility plugin and WooCommerce.
 - **What Dani does:** design only. Pages are designed as Claude artifacts, and Dani supplies the UI Kit and the BeTheme child theme.
@@ -52,8 +52,8 @@ Full detail: [`docs/PROJECT-BRIEF.md`](docs/PROJECT-BRIEF.md) and the UI Kit's b
   - prices incl. VAT, from the price list in `docs/design-thinking/inputs/`;
   - design thinking done; concept: https://claude.ai/artifact/PGUhTzjrTKZMvtJk63A5eN;
   - design build done: Claude Design canvas https://claude.ai/artifact/YPGJk3ZEvCXHS334QPjB8g (product page, system builder step, side basket, template checks, header; phone + desktop, light only). See `docs/design-build/summary.md`;
-  - **scope widened (Sara, 6 Dec):** the new shop is **sale only** for now: Infinity (X, Y and accessories) and sport (WS2, Mini Sport and accessories, from the live shop). Rent of X and Y stays a request form (`/rent/`) for now; online rent in the shop comes later (Sara, 7 Dec). Questions for Sara are in `docs/design-build/shop-scope.md`, and the 20 sport products (prices, specs, what's in the box) in `docs/design-build/sport-products.md`. Sport accessories are all different from the Infinity ones;
-  - next: plan the sport area (Sara still to confirm list vs promo prices and "mini visualizzazione"); Dani's review of the canvas, then `/design-review`.
+  - **scope widened (Sara, 6 Dec):** the new shop is **sale only** for now: Infinity (X, Y and accessories) and Whisper Active (WS2, Mini Sport and accessories, from the live shop). Rent of X and Y stays a request form (`/rent/`) for now; online rent in the shop comes later (Sara, 7 Dec). Questions for Sara are in `docs/design-build/shop-scope.md`, and the 20 Whisper Active products (prices, specs, what's in the box) in `docs/design-build/whisper-active-products.md`. Whisper Active accessories are all different from the Infinity ones;
+  - next: plan the Whisper Active area (Sara still to confirm list vs promo prices and "mini visualizzazione"); Dani's review of the canvas, then `/design-review`.
 
   The dev page's €459 price is a mistake: Whisper X is €90.
 - **Open items** (copy to check, quote attribution, live-site fixes): see the brief.
