@@ -75,4 +75,5 @@ Rent today is a quote request, not a shop flow: the `/rent/` page has a form wit
 - **Shop home and categories:** two areas, Infinity and Whisper Active, each with its own categories.
 - **Product page:** sale only on every product. X, Y and the Infinity kits get a small "Want to rent instead? Request a quote" link to the rent form, not a Buy / Rent choice. Leave room in the layout for a Buy / Rent choice later.
 - **Rent flow:** none in the shop for now. Online rent is a later phase (dates, price, basket); plan it when Sara has rent prices.
+- **Online rent, later:** the system builder (guests, guides, charging and bags worked out for you) is parked on the canvas for this. It left the sale flow on 7 Dec 2026, replaced by the System check in the basket; it can become the rent journey once Sara has rent prices (add dates, keep the guests and guides step).
 - **Whisper Active product pages:** 20 more products: 10 WS2 (kit and charging case included), 7 Mini Sport (kit included) and 3 sold for both (USB charger, Mini USB cable, belt clip), built on the same template as the Infinity ones. Kits as a "how many receivers" choice (1 to 6 or 10).
