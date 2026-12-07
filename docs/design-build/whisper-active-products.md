@@ -4,7 +4,7 @@ Copied from the live WooCommerce shop on 6 Dec 2026 (`whisper-system.net/whisper
 
 - **Sale only:** no rent for Whisper Active.
 - **Prices:** incl. VAT. "List" is the regular price; "promo" is the Black Friday price shown on 6 Dec, which is temporary.
-- **Product names:** kept as on the live shop for now (WS2, Mini Sport). Whether products such as "Mini Sport" are renamed too is TBC.
+- **Product names:** "Mini Sport" stays as it is for now (Dani, 7 Dec 2026). WS2 names are unchanged.
 - **Text:** specs and descriptions are as published, not yet edited. They need a UK English, plain-language pass before they go on the new pages.
 - **Photos:** every product has photos on the live shop (in `wp-content/uploads/2020/09/`).
 

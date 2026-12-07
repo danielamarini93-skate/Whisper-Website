@@ -19,7 +19,7 @@ toc = "<ul>" + "".join(f'<li><a href="#{i}">{t}</a></li>' for i, t in re.findall
 t = open(tpl, encoding="utf-8").read()
 vals = {"pagetitle": H.escape(title), "eyebrow": eyebrow, "headline": headline, "byline": H.escape(byline),
         "flagcount": str(n), "flaglabel": flaglabel, "otherurl": other_url, "otherlang": other_lang,
-        "otherlabel": other_label, "toclabel": toclabel, "toc": toc, "toplabel": toplabel, "body": body}
+        "otherlabel": other_label, "lang": lang, "toclabel": toclabel, "toc": toc, "toplabel": toplabel, "body": body}
 for k, v in vals.items(): t = t.replace("$" + k + "$", v)
 open(out, "w", encoding="utf-8").write(t)
 print(title, "| flags", n, "| h2", toc.count("<li>"), "| bytes", len(t), "| leftover $", re.findall(r"\$[a-z]+\$", t)[:3])
