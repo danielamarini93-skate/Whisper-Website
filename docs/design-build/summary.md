@@ -13,7 +13,7 @@ Built on the [Whisper UI Kit](https://claude.ai/artifact/9Qg4axyQyZoYDvsheAM6wE)
 | **1 · Product page: Whisper X** | Desktop; phone | Default; specs accordion open (phone); on sale; out of stock; added to basket (desktop and phone, side basket open) |
 | **2 · System builder (step 2)** | Desktop ×2, phone ×2, side basket | Started from Whisper X (1 receiver); 30 guests on the Whisper X standard kit; over 60 guests (quote prompt, phone); all added to basket |
 | **3 · Template check** | Infinity transmitter (desktop); charging base for Whisper X (phone) | Same layout, fed by different product data |
-| **4 · Header** | Desktop closed, Technology open, "Get your Whisper" open; phone menu | Copied from whisper-system.net |
+| **4 · Header and footer** | Header closed, Technology open, Whisper Active open, "Get your Whisper" open; phone menu; footer | Copied from whisper-system.net |
 | **5 · Every section expanded** | Desktop; phone | All accordions open, for any of the 15 products (Tweaks → product) |
 
 The frames marked as interactive work in Play: quantity steppers, the gallery thumbnails, "Add to basket" (opens the side basket), "Add" in "Complete your system", the kit presets and guest/guide steppers in the builder, and "Add all to basket".
@@ -31,7 +31,7 @@ The frames marked as interactive work in Play: quantity steppers, the gallery th
   - **Over 60 receivers:** an info alert offers a quote.
   - **Check value:** 30 guests on Whisper X standard = €3,241.00 (€108.03 per guest), as in the concept.
 - **Side basket**: slides in after "Add to basket". For a single receiver it shows "Complete your system" (transmitter and charging base, one tap each, plus "Build the whole system"). After the builder it lists the whole system with the price per guest.
-- **Header**: the live nav as it is (Technology, Solutions, Sport Shop, About; "Get your Whisper" with Rent, Buy online, Custom order), built with the kit's Header.
+- **Header and footer**: exact copies of the live site (7 Dec 2026), in plain markup with the live logo, icons, flags, menu photos and fonts (Montserrat in the top bar, Geist elsewhere). Not built with the kit's Header and Footer any more.
 
 ## Template: what changes per product
 
@@ -62,7 +62,15 @@ Header, Button (primary, secondary, ghost), IconButton, Icon, Badge, Accordion a
 - **Photos:** only cut-outs of Whisper X, Y and the transmitter exist; other tiles say "Photo TBC".
 - **Sale state:** the price (10% off) is an example only.
 - **Out of stock:** the "back in [date]" line and "ask us when it is back" are proposals.
-- **Nav:** copied exactly. One proposal: "Buy online" points to the shop home (`/whisper-store/`), because the live nav has no route to Whisper X, Y or the transmitter. The Black Friday promo is left out, because the offer has ended.
+- **Nav and footer (Dani, 7 Dec 2026):** exactly as on the live site, with these changes:
+  - "Sport Shop" is now **Whisper Active**: the desktop menu item and its dropdown, and the phone menu button (was "Shop sport");
+  - "Get your Whisper" opens the 3-card dropdown, and **Buy online** goes to the shop home;
+  - the XMAS SALE pill is kept, as live, and links to the shop home;
+  - the Whisper Active links (WS2, Mini) point to the shop home until the Whisper Active area is designed;
+  - the basket icon goes to the basket;
+  - below 1100px wide the header switches to the phone layout (logo and menu button), so the nav never collides with the button. TBC: the live site's own breakpoint.
+  - The dropdown's hover colour is the live light teal, which is below 4.5:1 on white. Flag for later.
+- **Live prototype:** a separate Claude Design canvas, https://claude.ai/artifact/2GnzxQx76LoXczP1k5wPfb. It opens on the shop home, full window, and every link moves between the real pages: shop home, category, all 15 product pages, the builder, basket, checkout and order confirmed. Pages are fluid, so the same link works on a phone. It is a copy: changes made on the design canvas must be copied to it.
 - **Tokens:** the kit publishes `tokens.json` but no `tokens.css`, so the canvas carries a `tokens.css` written from `tokens.json` (light values).
 - **Side basket after the builder** shows the 30-guest system; in a real build it lists whatever the table holds.
 
