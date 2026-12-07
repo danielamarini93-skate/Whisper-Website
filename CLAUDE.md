@@ -20,7 +20,7 @@ It holds the tokens, the brand book, 23 components and all assets. Its **WordPre
 
 - **Type:** Geist, weights 300–600.
 - **Colour:** teal is the main colour, used as a gradient on highlight words and icons: #1F5256 → #35949A on white, #2A9A9F → #8AF3F4 on black.
-- **Depth:** grey-black gradients (dark surfaces #2E2E2E → #050505; primary buttons #454545 → #1A1A1A).
+- **Depth:** grey-black gradients for dark surfaces (#2E2E2E → #050505). Primary buttons: black to a very dark teal (#000 → #0C3134 → #1A4F53; Dani, 7 Dec 2026, in the shop so far: the UI Kit still has #454545 → #1A1A1A). Outline buttons stay outlines on hover: a light tint, never a fill.
 - **Red #E52226:** one small touch per view only (the mark on the i).
 - **Buttons:** pill shape, 13px uppercase label, trailing arrow. Every CTA on a dark card is an outline; a teal fill is for the hero CTA only.
 - **Icons:** Lucide line icons in the teal gradient, on a grey #F4F4F4 square or circle.

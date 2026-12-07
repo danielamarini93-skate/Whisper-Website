@@ -72,9 +72,9 @@ Header, Button (primary, secondary, ghost), IconButton, Icon, Badge, Accordion a
   - for accessibility, the live light-teal hover and the teal-filled open button are not copied (both below 4.5:1). See the CTA and link rule below.
 - **One rule for every CTA and link (Dani, 7 Dec 2026: "CTA and links need to follow the same logic all the time"):**
   - buttons: pill, 13px uppercase label, trailing arrow, and the arrow is always the colour of the label;
-  - primary: dark gradient, white label; hover and open: black;
-  - secondary on light grounds: dark outline, dark label; hover fills dark, white label;
-  - outline on dark: white outline, white label; hover fills white, dark label;
+  - primary: a gradient from black to a very dark teal (#000 → #0C3134 → #1A4F53), white label; hover and open: the teal side slides across (Dani, 7 Dec 2026);
+  - secondary on light grounds: dark outline, dark label; hover stays an outline, with a pale teal-grey tint (#EEF4F4) and a firmer border, never a jump to a fill (Dani, 7 Dec 2026);
+  - outline on dark: white outline, white label; hover stays an outline, with a faint white tint and a full-white border;
   - teal fill: the hero CTA only;
   - text links inside page content: teal #0A6E71 (6:1 on white), underlined; hover dark;
   - nav and menu links: black or grey text; hover and open add an underline, never a colour change alone;
@@ -129,3 +129,9 @@ Built from the Whisper Infinity price list (PDF, IT) and checked against the liv
 - **Kit update to propose:** the "Accordion with rich content" proposal is withdrawn. The shop now needs two components instead: Tabs and a FAQ toggle list.
 - **Look:** a dark "techy" version (graphite image stages, grey page, dark bands) was tried and reverted at Dani's request. The shop stays on the light UI Kit look.
 - **All products:** every product page uses the same component, so all 15 get the tabs, the spec table and Essentials.
+- **Get your Whisper dropdown, redesigned (Dani, 7 Dec 2026):**
+  - a short heading ("How would you like your Whisper?") over three photo cards: Rent (tour group photo), Buy online (Whisper X, Y and transmitter photo), Custom order (transmitter close-up);
+  - each card: the photo, a teal-gradient icon on a grey circle, the title, the live sub-line, and one action in the button label style (Request a quote, Shop now, Find out more);
+  - hover: the card lifts, its border goes dark, the photo zooms slightly and the arrow moves;
+  - in the shop, Buy online is the current card: a teal border, a "You're in the shop" badge, `aria-current="page"`, and its action reads "Shop home";
+  - on the canvas: "Get your Whisper open" (in the shop) and "Rent hovered" artboards in row 4; the header has two Tweaks, `current` (shop / none) and `hoverCard`.
