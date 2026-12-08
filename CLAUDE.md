@@ -14,19 +14,32 @@ How Dani works (process, principles, GitHub routine) lives in the `dani-studio` 
 
 **Whisper UI Kit:** https://claude.ai/artifact/9Qg4axyQyZoYDvsheAM6wE
 
-It holds the tokens, the brand book, 23 components and all assets. Its **WordPress + BeTheme** section explains how to build each component on the site.
+It holds the tokens, the brand book, 23 components and all assets. It still shows the old teal brand until the rebuild to the 2027 identity is done. Its **WordPress + BeTheme** section explains how to build each component on the site.
 
-## Brand decisions (final)
+## Brand decisions (new identity, adopted 8 Dec 2026)
 
-- **Type:** Geist, weights 300–600.
-- **Colour:** teal is the main colour, used as a gradient on highlight words and icons: #1F5256 → #35949A on white, #2A9A9F → #8AF3F4 on black.
-- **Depth:** grey-black gradients for dark surfaces (#2E2E2E → #050505). Primary buttons: black to a very dark teal (#000 → #0C3134 → #1A4F53; Dani, 7 Dec 2026, in the shop and the UI Kit). Outline buttons stay outlines on hover: a light tint, never a fill.
-- **Red #E52226:** one small touch per view only (the mark on the i).
-- **Buttons:** pill shape, 13px uppercase label, trailing arrow. Every CTA on a dark card is an outline; a teal fill is for the hero CTA only.
-- **Icons:** Lucide line icons in the teal gradient, on a grey #F4F4F4 square or circle.
-- **Accessibility:** 16px body text, a teal focus ring, 44px tap targets, pinch-zoom allowed, 4.5:1 text contrast.
+The 2027 brand book replaces the Geist, teal and Lucide brand (Dani, 8 Dec 2026). Full detail: [`docs/brand/whisper-2027.md`](docs/brand/whisper-2027.md) and, for sport, [`docs/brand/whisper-active.md`](docs/brand/whisper-active.md). The UI Kit, shop and child theme are being rebuilt to it.
 
-Full detail: [`docs/PROJECT-BRIEF.md`](docs/PROJECT-BRIEF.md) and the UI Kit's brand book.
+- **Logo:** the wordmark with rounded corners, in Grafite, with the red **ear-point** on the i. The ear-point alone is the symbol (favicon, bullets, status).
+- **Colour:**
+  - Grafite #303030 for text (it replaces black), Avorio #F4F3F0 for the page, Red Whisper #B71919 as the accent;
+  - Carbone #221F20 for dark bands, Nebbia #E6E5E2 for cards, Cenere #8A8784 for lines and inactive elements, Glow #6FD3EA for "on / listening" (digital, on dark only);
+  - **no teal**.
+- **Red:** at most 5% of any surface, with one red touch per view (the ear-point, one label or one highlight). The site follows this rule, not the red buttons in the book's website mock-ups (Dani, 8 Dec 2026).
+- **Type:** Rubik for headings (Medium) and Nunito Sans for text (400, 600).
+- **Buttons:** pill shape, 13px uppercase label, trailing arrow. Primary is Grafite with an Avorio label; outlines stay outlines on hover.
+- **Icons:** Phosphor Light in Grafite, on a Nebbia circle or square.
+- **Corners:** none sharp. 8px fields, 16px cards, 32px panels, pill buttons.
+- **Claim:** "Listen closer." (Dani, 8 Dec 2026).
+- **Whisper Active** has its own identity, used for Active products in the shop (Dani, 8 Dec 2026):
+  - the old black wordmark plus a pixel ACTIVE;
+  - Active Red #E93920, Night Black #040606 and white;
+  - Barlow Condensed, Inter and Space Mono.
+- **Accessibility:**
+  - unchanged rules: 16px body text, 44px tap targets, pinch-zoom allowed, 4.5:1 text contrast;
+  - focus ring: Grafite on light, Glow on dark;
+  - Cenere fails as a text colour (3.2:1), so captions use #67635F (proposed);
+  - white on Active Red is 4.14:1, so buttons use #D0301A or a black label (proposed).
 
 ## Where things are
 
@@ -36,6 +49,7 @@ Full detail: [`docs/PROJECT-BRIEF.md`](docs/PROJECT-BRIEF.md) and the UI Kit's b
 | Every design, study and audit (artifact links) | [`docs/artifacts.md`](docs/artifacts.md) |
 | Website copy, EN and IT (source) | [`docs/copy/`](docs/copy/) |
 | BeTheme child theme, snippets, demo | [`wordpress/betheme-child-whisper/`](wordpress/betheme-child-whisper/README.md) |
+| Brand books (2027 masterbrand, Whisper Active), summarised | [`docs/brand/`](docs/brand/whisper-2027.md) |
 | Shop product page: design thinking (audit, research, strategy, concept) | [`docs/design-thinking/`](docs/design-thinking/summary.md) |
 | Shop: design build (plan, live nav, summary, canvas link) | [`docs/design-build/`](docs/design-build/summary.md) |
 | Process outputs still to come | `docs/design-review/` |
