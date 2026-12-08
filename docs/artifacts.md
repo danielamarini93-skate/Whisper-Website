@@ -8,7 +8,7 @@ All are private unless noted. Share a page from its Share menu before sending it
 
 | Page | Link | Notes |
 |---|---|---|
-| Whisper UI Kit | https://claude.ai/artifact/9Qg4axyQyZoYDvsheAM6wE | Shared: anyone with the link |
+| Whisper UI Kit | https://claude.ai/artifact/9Qg4axyQyZoYDvsheAM6wE | Shared: anyone with the link. 2027 identity from version 7 (8 Dec 2026) |
 | Homepage audit (desktop + mobile) | https://claude.ai/artifact/5MbA8CxCd2PcHFcnHgie8A | Shared: anyone with the link |
 
 ## Design canvases (Claude Design)
@@ -65,3 +65,11 @@ The AI Translation artboard is 9,380px tall, above the canvas's documented 8,000
 | 24 | Website copy, IT | https://claude.ai/artifact/EgqyEQ51HCaTvnPSdjvLtp | [`copy/website-copy-it.md`](copy/website-copy-it.md) |
 
 These were editable Docs on the old account. Here they are read-only pages built from the Markdown, which is the version to edit. Each page highlights every "[confirm: …]" fact flag (83 in EN, 85 in IT) and links to the other language. The client summary (20) now links to these pages.
+
+## Shop (WooCommerce)
+
+| Stage | What | Link |
+|---|---|---|
+| Design thinking | Product page concept (Whisper X) | https://claude.ai/artifact/PGUhTzjrTKZMvtJk63A5eN |
+| Design build | Claude Design canvas: product page, system builder, side basket, template checks, header and footer | https://claude.ai/artifact/YPGJk3ZEvCXHS334QPjB8g |
+| Design build | Live prototype of the shop: full window, pages linked, starts on the shop home | https://claude.ai/artifact/2GnzxQx76LoXczP1k5wPfb |

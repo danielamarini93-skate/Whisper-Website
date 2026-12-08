@@ -13,7 +13,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'WHISPER_KIT_VERSION', '1.0.0' );
+define( 'WHISPER_KIT_VERSION', '1.0.1' );
 
 /* Set to false if BeTheme's Theme Options already loads Geist with weights 300–600. */
 if ( ! defined( 'WHISPER_KIT_LOAD_GEIST' ) ) {
