@@ -14,11 +14,17 @@ How Dani works (process, principles, GitHub routine) lives in the `dani-studio` 
 
 **Whisper UI Kit:** https://claude.ai/artifact/9Qg4axyQyZoYDvsheAM6wE
 
-It holds the tokens, the brand book, 23 components and all assets. It still shows the old teal brand until the rebuild to the 2027 identity is done. Its **WordPress + BeTheme** section explains how to build each component on the site.
+It holds the tokens, the brand book, 26 components and all assets. **Rebuilt to the 2027 identity on 8 Dec 2026 (version 7):**
+- Avorio, Grafite, Red Whisper and Carbone tokens, plus the Whisper Active palette;
+- Rubik and Nunito Sans; Phosphor Light icons;
+- the new logo, the ear-point (`EarPoint`) and the listening waves (`Waves`);
+- a Whisper Active section with its lockup and `ActiveCard`.
+
+The 2027 logo and Active lockup are traced from the PDFs; the agency's master SVGs are TBC. Its **WordPress + BeTheme** section describes the 2027 target; the child theme still ships the 2026 look until it is rebuilt.
 
 ## Brand decisions (new identity, adopted 8 Dec 2026)
 
-The 2027 brand book replaces the Geist, teal and Lucide brand (Dani, 8 Dec 2026). Full detail: [`docs/brand/whisper-2027.md`](docs/brand/whisper-2027.md) and, for sport, [`docs/brand/whisper-active.md`](docs/brand/whisper-active.md). The UI Kit, shop and child theme are being rebuilt to it.
+The 2027 brand book replaces the Geist, teal and Lucide brand (Dani, 8 Dec 2026). Full detail: [`docs/brand/whisper-2027.md`](docs/brand/whisper-2027.md) and, for sport, [`docs/brand/whisper-active.md`](docs/brand/whisper-active.md). The UI Kit is rebuilt (8 Dec 2026); the shop and the child theme are next.
 
 - **Logo:** the wordmark with rounded corners, in Grafite, with the red **ear-point** on the i. The ear-point alone is the symbol (favicon, bullets, status).
 - **Colour:**

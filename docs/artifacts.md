@@ -8,7 +8,7 @@ All are private unless noted. Share a page from its Share menu before sending it
 
 | Page | Link | Notes |
 |---|---|---|
-| Whisper UI Kit | https://claude.ai/artifact/9Qg4axyQyZoYDvsheAM6wE | Shared: anyone with the link |
+| Whisper UI Kit | https://claude.ai/artifact/9Qg4axyQyZoYDvsheAM6wE | Shared: anyone with the link. 2027 identity from version 7 (8 Dec 2026) |
 | Homepage audit (desktop + mobile) | https://claude.ai/artifact/5MbA8CxCd2PcHFcnHgie8A | Shared: anyone with the link |
 
 ## Design canvases (Claude Design)
