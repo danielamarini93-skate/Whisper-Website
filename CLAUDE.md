@@ -58,6 +58,7 @@ The 2027 brand book replaces the Geist, teal and Lucide brand (Dani, 8 Dec 2026)
 | Brand books (2027 masterbrand, Whisper Active), summarised | [`docs/brand/`](docs/brand/whisper-2027.md) |
 | Shop product page: design thinking (audit, research, strategy, concept) | [`docs/design-thinking/`](docs/design-thinking/summary.md) |
 | Shop: design build (plan, live nav, summary, canvas link) | [`docs/design-build/`](docs/design-build/summary.md) |
+| Locations page: audit of the live page, what to ask for each location | [`docs/locations.md`](docs/locations.md) |
 | Process outputs still to come | `docs/design-review/` |
 
 ## Status (8 Nov 2026)
