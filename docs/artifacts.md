@@ -73,3 +73,10 @@ These were editable Docs on the old account. Here they are read-only pages built
 | Design thinking | Product page concept (Whisper X) | https://claude.ai/artifact/PGUhTzjrTKZMvtJk63A5eN |
 | Design build | Claude Design canvas: product page, system builder, side basket, template checks, header and footer | https://claude.ai/artifact/YPGJk3ZEvCXHS334QPjB8g |
 | Design build | Live prototype of the shop: full window, pages linked, starts on the shop home | https://claude.ai/artifact/2GnzxQx76LoXczP1k5wPfb |
+
+## Locations page
+
+| What | Link |
+|---|---|
+| Data sheet for Giulia: the 19 cards on the live page today, what's missing, a column for each field to fill (18 Dec 2026) | https://claude.ai/artifact/7G71raL7z3PNekNS38MgJb |
+| Redesign draft, Claude Design canvas: desktop page with search and region filters, phone, card anatomy (2027 brand, UI Kit installed) | https://claude.ai/artifact/SeyeDSUGmn2sGQWbEmgMSa |

@@ -61,3 +61,8 @@ Checked on 18 Dec 2026 against the live pages [/locations/](https://whisper-syst
 9. **Optional:** a Google Maps link, a photo of the office or the person.
 
 Plus, once for the whole page: the final list of 18 (what to add or remove compared with the 19 cards), the number of countries to claim, and who signs off the data.
+
+## Sheet and redesign draft (18 Dec 2026)
+
+- **Data sheet for Giulia:** https://claude.ai/artifact/7G71raL7z3PNekNS38MgJb. One row per location, already filled with what the live page shows, a status (to fill, to check, confirmed, remove), and a column for each field above. A second sheet holds the questions for the whole page; a third explains how to fill it in. Private until Dani shares it.
+- **Redesign draft:** https://claude.ai/artifact/SeyeDSUGmn2sGQWbEmgMSa. Built with the 2027 UI Kit: light hero with the ear-point as the page's one red touch, a Carbone headquarters card, search by city or country, region filters (Europe, Middle East and Africa, Americas), and cards that show a field only when there is data. Locations with no direct contact get one "Contact through headquarters" link instead of the shared number. Canada and Latin America become a note on the Miami card. Uses today's data (17 locations plus the headquarters), to be updated from the sheet.
