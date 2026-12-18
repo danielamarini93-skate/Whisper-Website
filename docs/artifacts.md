@@ -73,6 +73,7 @@ These were editable Docs on the old account. Here they are read-only pages built
 | Design thinking | Product page concept (Whisper X) | https://claude.ai/artifact/PGUhTzjrTKZMvtJk63A5eN |
 | Design build | Claude Design canvas: product page, system builder, side basket, template checks, header and footer | https://claude.ai/artifact/YPGJk3ZEvCXHS334QPjB8g |
 | Design build | Live prototype of the shop: full window, pages linked, starts on the shop home | https://claude.ai/artifact/2GnzxQx76LoXczP1k5wPfb |
+| Design build | Shop prototype as a plain web page (no canvas), opens on the shop home. A copy of the live prototype made 18 Dec 2026: rebuild it after changes | https://claude.ai/artifact/NqwGck36CJ36kixEQWkgwR |
 
 ## Locations page
 

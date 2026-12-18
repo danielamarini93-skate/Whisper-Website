@@ -81,6 +81,7 @@ Header, Button (primary, secondary, ghost), IconButton, Icon, Badge, Accordion a
   - focus: the teal ring everywhere.
   - **Bug fixed:** the shop stylesheet coloured every link in a page teal, and that beat the kit's button colours, so buttons that are links ("Shop all products", "Go to checkout") had teal labels on dark. The teal now applies only to plain text links inside the page content.
 - **Live prototype:** a separate Claude Design canvas, https://claude.ai/artifact/2GnzxQx76LoXczP1k5wPfb. It opens on the shop home, full window, and every link moves between the real pages: shop home, category, all 15 product pages, the builder, basket, checkout and order confirmed. Pages are fluid, so the same link works on a phone. It is a copy: changes made on the design canvas must be copied to it.
+- **Full-page prototype (18 Dec 2026):** https://claude.ai/artifact/NqwGck36CJ36kixEQWkgwR. The same pages as a plain web page, with no canvas around them, opening on the shop home. Use this link to share. It is a copy: rebuild it whenever the live prototype changes.
 - **Tokens:** the kit publishes `tokens.json` but no `tokens.css`, so the canvas carries a `tokens.css` written from `tokens.json` (light values).
 - **Side basket after the builder** shows the 30-guest system; in a real build it lists whatever the table holds.
 
