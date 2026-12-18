@@ -70,6 +70,13 @@ Rent today is a quote request, not a shop flow: the `/rent/` page has a form wit
 7. ~~**Shared accessories:**~~ **Answered (Sara, 6 Dec):** the microphones and all the accessories are different from the Infinity ones. Whisper Active and Infinity accessories stay separate.
 8. ~~**Kits:**~~ **Answered from the live shop:** each kit is 1 transmitter + 1, 2, 3, 4, 5, 6 or 10 receivers (WS2 €285 to €1,527; Mini Sport €250 to €1,322, list prices).
 
+## Questions on the e-commerce brief (18 Dec 2026)
+
+The brief ("Brief operativo ecommerce Whisper Infinity", copy in `docs/design-thinking/inputs/ecommerce-brief-it.md`) covers the 15 Infinity products only. Two points to settle with whoever wrote it:
+
+1. **Whisper Active is missing.** Since Sara's message of 6 Dec the shop sells Whisper Active too. Will the brief add categories, attributes and filters for the 20 Active products, or do they stay on the live shop for now?
+2. **Top-level categories.** The brief proposes "Radioguide unidirezionali" and "Accessori per radioguide". With Active in the shop, the prototype splits by range first (Infinity / Whisper Active), with the brief's subcategories under Infinity. "Unidirezionali" also doesn't fit Active, because the WS2 is two-way. Which structure should WooCommerce use?
+
 ## Design impact (to plan once the answers are in)
 
 - **Shop home and categories:** two areas, Infinity and Whisper Active, each with its own categories.
