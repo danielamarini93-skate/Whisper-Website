@@ -66,3 +66,13 @@ Plus, once for the whole page: the final list of 18 (what to add or remove compa
 
 - **Data sheet for Giulia:** https://claude.ai/artifact/7G71raL7z3PNekNS38MgJb. One row per location, already filled with what the live page shows, a status (to fill, to check, confirmed, remove), and a column for each field above. A second sheet holds the questions for the whole page; a third explains how to fill it in. Private until Dani shares it.
 - **Redesign draft:** https://claude.ai/artifact/SeyeDSUGmn2sGQWbEmgMSa. Built with the 2027 UI Kit: light hero with the ear-point as the page's one red touch, a Carbone headquarters card, search by city or country, region filters (Europe, Middle East and Africa, Americas), and cards that show a field only when there is data. Locations with no direct contact get one "Contact through headquarters" link instead of the shared number. Canada and Latin America become a note on the Miami card. Uses today's data (17 locations plus the headquarters), to be updated from the sheet.
+
+## Current site branding (18 Dec 2026)
+
+The redesign draft now uses the current site's look, not the 2027 identity, because the rebrand is on hold (Dani, 18 Dec 2026):
+- header and footer copied from the live site (the same as the shop prototype), with shop links pointing to the live store;
+- the 2026 UI Kit (Geist, teal accents, Lucide icons, 14px corners) in place of Rubik, Avorio and the ear-point;
+- the 2027 ear-point and listening waves removed.
+
+Content, search and filters are unchanged.
+

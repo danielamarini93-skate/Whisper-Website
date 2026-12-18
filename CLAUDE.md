@@ -24,6 +24,8 @@ The 2027 logo and Active lockup are traced from the PDFs; the agency's master SV
 
 ## Brand decisions (new identity, adopted 8 Dec 2026)
 
+> **On hold (Dani, 18 Dec 2026): no rebrand for now.** New designs use the current site's look: the 2026 UI Kit (Geist, teal, Lucide) and the header and footer copied from the live site, as in the shop prototype. The 2027 identity below stays documented for later.
+
 The 2027 brand book replaces the Geist, teal and Lucide brand (Dani, 8 Dec 2026). Full detail: [`docs/brand/whisper-2027.md`](docs/brand/whisper-2027.md) and, for sport, [`docs/brand/whisper-active.md`](docs/brand/whisper-active.md). The UI Kit is rebuilt (8 Dec 2026); the shop and the child theme are next.
 
 - **Logo:** the wordmark with rounded corners, in Grafite, with the red **ear-point** on the i. The ear-point alone is the symbol (favicon, bullets, status).
