@@ -161,3 +161,16 @@ Built from the Whisper Infinity price list (PDF, IT) and checked against the liv
 
 The category page has a second row of chips, **Works with**: Any, Whisper X, Whisper Y, Infinity transmitter. Choosing a device shows the Infinity products that work with it, using the compatibility in the e-commerce brief (3.3); the dual USB adapter counts as universal. The row is hidden when Whisper Active is chosen. Updated in the live prototype and the full-page copy.
 
+
+## Update: one-way / two-way and technical filters (22 Dec 2026)
+
+Following Dani's answers of 22 Dec (see `shop-scope.md`). Updated in the live prototype (version 23) and the full-page copy.
+
+- **Shop home:** "Most bought" is replaced by **"One-way or two-way?"**, two cards:
+  - **One-way:** "One voice, the whole group listens." Infinity and Mini Sport; 2.4 GHz, up to 100–150 m.
+  - **Two-way:** "Talk, and hear them answer." WS2; UHF 769–928 MHz, up to 500 m.
+  - Each card opens All products already filtered (`Category.dc.html?comm=one` or `?comm=two`).
+- **All products:** below "Works with", three rows of **technical filters**: Communication (one-way, two-way), Range (up to 100, 150 or 500 m), Frequency (2.4 GHz, UHF 769–928 MHz). Each chip shows how many products match; chips that would give no results are greyed out. A "Clear filters" link appears when a filter is on.
+  - Every product takes the specs of its system: Infinity one-way, 2.4 GHz, 100 m (price list); Mini Sport one-way, 2.4 GHz, 150 m; WS2 two-way, UHF, 500 m (live shop). The three shared Whisper Active accessories (10-port charger, mini USB cable, belt clip) count for both Active systems.
+  - Filters by use case are for step 2.
+- **Whisper Y:** battery is now 160 h everywhere (card, product page, home tile).
