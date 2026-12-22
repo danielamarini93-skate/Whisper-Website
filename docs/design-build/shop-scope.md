@@ -65,8 +65,8 @@ Rent today is a quote request, not a shop flow: the `/rent/` page has a form wit
 2. ~~**Rent prices:**~~ Not needed until online rent is planned.
 3. ~~**Rent what:**~~ Not needed until online rent is planned.
 4. ~~**Whisper Active product data:**~~ **Answered (Sara, 6 Dec):** take prices from the live shop. Each live product page also has specs, a description, what's in the box and photos: all copied into [`whisper-active-products.md`](whisper-active-products.md).
-5. **Promo prices** (still open; we design with list prices meanwhile): should we design with the list price (the Black Friday promo is temporary)? Should the shop show sale prices as a feature?
-6. **"Mini visualizzazione":** does it mean the small thumbnails on the live shop, or something else?
+5. ~~**Promo prices**~~ **Answered (Dani, 22 Dec):** use the prices that are live, not the promo ones. Was: should we design with the list price (the Black Friday promo is temporary)? Should the shop show sale prices as a feature?
+6. ~~**"Mini visualizzazione":**~~ **Answered (Dani, 22 Dec):** real cards and product pages, as in the prototype's shop home and All products.
 7. ~~**Shared accessories:**~~ **Answered (Sara, 6 Dec):** the microphones and all the accessories are different from the Infinity ones. Whisper Active and Infinity accessories stay separate.
 8. ~~**Kits:**~~ **Answered from the live shop:** each kit is 1 transmitter + 1, 2, 3, 4, 5, 6 or 10 receivers (WS2 €285 to €1,527; Mini Sport €250 to €1,322, list prices).
 
@@ -76,6 +76,20 @@ The brief ("Brief operativo ecommerce Whisper Infinity", copy in `docs/design-th
 
 1. **Whisper Active is missing.** Since Sara's message of 6 Dec the shop sells Whisper Active too. Will the brief add categories, attributes and filters for the 20 Active products, or do they stay on the live shop for now?
 2. **Top-level categories.** The brief proposes "Radioguide unidirezionali" and "Accessori per radioguide". With Active in the shop, the prototype splits by range first (Infinity / Whisper Active), with the brief's subcategories under Infinity. "Unidirezionali" also doesn't fit Active, because the WS2 is two-way. Which structure should WooCommerce use?
+
+## Feedback and answers from Dani (22 Dec 2026)
+
+On the recap email of 18 Dec. Agreed as designed: sale only (Infinity 15 + Whisper Active 20); rent stays the `/rent/` form; product page layout and tabs; side basket with System check in place of a separate builder.
+
+- **Brand:** keep working in the **current site style**. No 2027 rebrand for now.
+- **Shop home:** landing-page style is fine. To consider: organising it by category, **one-way / two-way**. To consider: replacing the **best sellers** section with a one-way / two-way category section.
+- **All products:** add **technical filters**, for example one-way / two-way, range, frequency (examples, not a fixed list). Filters by use case (tourism, museums, sport…) may come in a second step.
+- **Whisper Active:** it becomes a **descriptive page** on the site; whether that page uses a new brand is a question for Sara. The **Active products are sold in the general shop**, not in a separate one.
+- **Whisper Active prices:** the live ones, not the promo.
+- **Whisper Y battery:** **160 h** (the site's figure, not the price list's 150 h).
+- **Official accessory names** (X-Charge, Y-Charge, Round Bag…): to ask the warehouse.
+
+Still open: the rest of the path (basket page, checkout, confirmation) got no comment; the Active descriptive page's brand (Sara).
 
 ## Design impact (to plan once the answers are in)
 
