@@ -64,11 +64,11 @@ Type the class in **Element › Advanced › Custom CSS class**. Several classes
 
 | Class | Look | Use on |
 |---|---|---|
-| `wb-btn-primary` | Dark grey gradient, slides to black on hover | The one main action per view |
-| `wb-btn-secondary` | Dark outline, fills on hover | Second action; light product tiles |
+| `wb-btn-primary` | Black to very dark teal gradient, slides to the teal end on hover | The one main action per view |
+| `wb-btn-secondary` | Dark outline, light teal-grey tint on hover (stays an outline) | Second action; light product tiles |
 | `wb-btn-accent` | Teal fill | Hero CTA only |
 | `wb-btn-on-dark` | White fill | Main action on black |
-| `wb-btn-outline-on-dark` | White outline, fills white on hover | Every CTA on dark tiles and photos |
+| `wb-btn-outline-on-dark` | White outline, faint white tint on hover (stays an outline) | Every CTA on dark tiles and photos |
 | `wb-btn-ghost` | Text only | Tertiary actions |
 | `wb-btn-sm` / `wb-btn-full` | 40px tall / full width | Tiles, header / mobile forms |
 | `wb-link` | Uppercase underlined link with arrow | "Inside Whisper Lab", "See all" |

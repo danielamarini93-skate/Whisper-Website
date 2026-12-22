@@ -44,7 +44,7 @@ Questo è il copy completo in italiano di tutte le pagine del nuovo sito Whisper
 ### Navigazione principale
 
 - **Tecnologia** — Radioguide unidirezionali (Whisper X & Y) · Traduzione simultanea AI (Whisper T) · Sistemi bidirezionali (WS2) · Audioguide & My Muse
-- **Soluzioni** — Turismo · Musei · Business, eventi e visite aziendali · Formazione · Sport
+- **Soluzioni** — Turismo · Musei · Business, eventi e visite aziendali · Formazione · Whisper Active
 - **Whisper Active**
 - **Chi siamo** — Azienda · Whisper Lab · Green Whisper · Partnership · Sedi
 - Pulsante principale: **Scegli il tuo Whisper**
@@ -60,7 +60,7 @@ Riga introduttiva: *Whisper. Radioguide wireless, audioguide e traduttori simult
 | Business e visite aziendali | Bidirezionali (WS2 · Mini) | Assistenza tecnica | Green Whisper |
 | Eventi e congressi | Audioguide & app My Muse | FAQ | Partnership |
 | Formazione |  | Contatti | Sedi |
-| Sport |  |  | Lavora con noi |
+| Whisper Active |  |  | Lavora con noi |
 
 Riga legale: © 2026 JustListen Technology Ltd · Malta · P.IVA \[confermare\] · info@whisper-system.com · Privacy · Cookie · Condizioni di vendita · Condizioni di noleggio
 
@@ -175,7 +175,7 @@ Pulsante: **Trova la sede più vicina**
 
 **H2: La soluzione giusta per il vostro settore**
 
-Riquadri: Turismo · Musei · Business e visite aziendali · Eventi e congressi · Formazione · Sport
+Riquadri: Turismo · Musei · Business e visite aziendali · Eventi e congressi · Formazione · Whisper Active
 
 Banner: **Whisper Active.** Audio wireless bidirezionale per allenamento, equitazione e sport. Partner ufficiale del Longines Global Champions Tour. Link: Scopri Whisper Active
 
@@ -1155,7 +1155,7 @@ Titolo form: **Ricevi un preventivo d'acquisto**
 - Mi interessa (card a scelta singola): Radioguide (X & Y) · Traduzione AI (T) · Bidirezionale (WS2) · Audioguide & My Muse \*
 - Numero di ricevitori \*
 - Numero di trasmettitori
-- Settore: Turismo · Museo · Business ed eventi · Formazione · Sport · Altro
+- Settore: Turismo · Museo · Business ed eventi · Formazione · Whisper Active · Altro
 - Nome e cognome \*
 - Azienda o ente \*
 - Email \*
@@ -1798,7 +1798,7 @@ Titolo form: **Scrivici**
 - Email \*
 - Telefono (con prefisso internazionale)
 - Paese \*
-- Settore: Turismo · Museo · Business ed eventi · Formazione · Sport · Altro
+- Settore: Turismo · Museo · Business ed eventi · Formazione · Whisper Active · Altro
 - Numero di persone / quantità
 - Messaggio \*
 - Consenso: Acconsento al trattamento dei miei dati secondo l'Informativa privacy. \*

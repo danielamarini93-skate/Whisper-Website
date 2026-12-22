@@ -1,6 +1,6 @@
 # Design build plan: shop product page + system builder
 
-_Stage 2 of 3 (design thinking → **design build** → design review) · 5 Dec 2026 · Status: **waiting for Dani's OK**_
+_Stage 2 of 3 (design thinking → **design build** → design review) · 5 Dec 2026 · Status: **approved by Dani 5 Dec 2026; built (see [`summary.md`](summary.md))**_
 
 **Inputs:**
 - [`../design-thinking/summary.md`](../design-thinking/summary.md), including Dani's feedback of 5 Dec;
@@ -23,13 +23,13 @@ _Stage 2 of 3 (design thinking → **design build** → design review) · 5 Dec 
 - **Navigation** copied from the live site (utility bar + main bar + dropdowns + "Get your Whisper" card).
 
 ## Screens and states, in order (phone first, then desktop)
-- [ ] **1. Product page: Whisper X (receiver)**
+- [x] **1. Product page: Whisper X (receiver)**
   - **States:** default; accordion open; added to basket (side basket open, with "Complete your system →"); on sale (crossed-out price); out of stock (TBC copy).
-- [ ] **2. System builder (step 2)**
+- [x] **2. System builder (step 2)**
   - **States:** empty, or started from Whisper X with 1 receiver; kit preset applied (e.g. 30 guests, X standard); over 60 receivers ("Get a quote" prompt).
-- [ ] **3. Side basket** (after "Add all to basket")
-- [ ] **4. Template check:** the product page as the **Infinity transmitter** and as one **accessory** (charging base), to prove the template.
-- [ ] **5. Header:** the live navigation, desktop open states (Technology dropdown, "Get your Whisper" card) and the mobile side menu.
+- [x] **3. Side basket** (after "Add all to basket")
+- [x] **4. Template check:** the product page as the **Infinity transmitter** and as one **accessory** (charging base), to prove the template.
+- [x] **5. Header:** the live navigation, desktop open states (Technology dropdown, "Get your Whisper" card) and the mobile side menu.
 
 **Breakpoints:** phone 390 px and desktop 1440 px. Tablet follows from the fluid layout and isn't designed separately (TBC).
 
@@ -49,12 +49,9 @@ _Stage 2 of 3 (design thinking → **design build** → design review) · 5 Dec 
 - **SystemBuilderTable:** product rows, quantity stepper, line total, kit presets, summary.
 - **SideBasket:** line items, subtotal, "Complete your system".
 
-## Open questions
-1. **Breakpoints:** are phone + desktop enough, or do you want tablet too?
-2. **Done means:**
-   - screens to present to the client;
-   - a clickable prototype (product page → builder → basket);
-   - or a developer hand-off for the site owner (component notes plus WooCommerce mapping)?
-3. **Nav proposal:** OK to add a shop link for the Infinity range (see `live-nav.md`), or copy the live nav exactly?
-4. **Dark theme:** design it too, or light only for now? The live site is light.
-5. **Copy:** I draft it from the brief and price list as we go (TBC items stay marked). OK?
+## Answers (Dani, 5 Dec 2026)
+1. **Breakpoints:** phone (390 px) and desktop (1440 px).
+2. **Done means:** screens to present to the client.
+3. **Nav:** not answered. Default: copy the live nav exactly; the Infinity shop link is shown only as a marked proposal.
+4. **Theme:** light only.
+5. **Copy:** not answered. Default: drafted from the brief and price list, TBC items marked.

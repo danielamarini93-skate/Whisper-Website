@@ -46,7 +46,7 @@ Italian equivalents are mapped in the Italian document.
 ### Main navigation
 
 - **Technology** — One-way systems (Whisper X & Y) · AI translation (Whisper T) · Two-way systems (WS2) · Audio guides & My Muse
-- **Solutions** — Tourism · Museums · Business, events & site tours · Education · Sport
+- **Solutions** — Tourism · Museums · Business, events & site tours · Education · Whisper Active
 - **Whisper Active**
 - **About** — Company · Whisper Lab · Green Whisper · Partnership · Locations
 - Primary button: **Get your Whisper**
@@ -62,7 +62,7 @@ Intro line: *Whisper. Wireless radio guide systems, audio guide equipment and si
 | Business & site tours | Two-way (WS2 · Mini) | Technical assistance | Green Whisper |
 | Events & conferences | Audio guides & My Muse app | FAQ | Partnership |
 | Education |  | Contact | Locations |
-| Sport |  |  | Work with us |
+| Whisper Active |  |  | Work with us |
 
 Legal line: © 2026 JustListen Technology Ltd · Malta · VAT \[confirm\] · info@whisper-system.com · Privacy · Cookies · Terms of sale · Terms of rental
 
@@ -155,7 +155,7 @@ Button: **Find your nearest office**
 
 **H2: Find the right radio guide solution**
 
-Tiles: Tourism · Museums · Business & site tours · Events & conferences · Education · Sport
+Tiles: Tourism · Museums · Business & site tours · Events & conferences · Education · Whisper Active
 
 Banner: **Whisper Active.** Two-way wireless audio for coaching, riding and training. Official partner of the Longines Global Champions Tour. Link: Discover Whisper Active
 
@@ -1109,7 +1109,7 @@ Form title: **Get a purchase quote**
 - I’m interested in (radio cards): One-way (X & Y) · AI translation (T) · Two-way (WS2) · Audio guides & My Muse \*
 - Quantity of receivers \*
 - Quantity of transmitters
-- Sector: Tourism · Museum · Business & events · Education · Sport · Other
+- Sector: Tourism · Museum · Business & events · Education · Whisper Active · Other
 - Full name \*
 - Company \*
 - Email \*
@@ -1736,7 +1736,7 @@ Form title: **Send us a message**
 - Email \*
 - Phone (with country code)
 - Country \*
-- Sector: Tourism · Museum · Business & events · Education · Sport · Other
+- Sector: Tourism · Museum · Business & events · Education · Whisper Active · Other
 - Group size / quantity
 - Message \*
 - Consent: I agree to the processing of my data under the Privacy Policy. \*

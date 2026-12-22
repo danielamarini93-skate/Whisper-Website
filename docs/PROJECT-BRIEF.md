@@ -92,7 +92,7 @@ Business & Events is one card, Sport is removed and Whisper Active sits higher o
   - "2-year warranty";
   - "delivered and collected".
 - **Quote attribution:** the real name and organisation still need confirming. The figures don't agree either (5 million vs 4.5M+).
-- **Italy vs Malta:** the wording conflicts ("engineered in Italy" against "Headquartered in Malta").
+- **Italy vs Malta:** settled on 6 Dec 2026: Whisper is based in Malta. Still TBC: whether the "engineered in Italy" line stays in the copy.
 - **Live-site fixes:**
   - remove the expired Halloween promo;
   - turn off flags in WPML;
