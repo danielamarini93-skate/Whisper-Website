@@ -174,3 +174,10 @@ Following Dani's answers of 22 Dec (see `shop-scope.md`). Updated in the live pr
   - Every product takes the specs of its system: Infinity one-way, 2.4 GHz, 100 m (price list); Mini Sport one-way, 2.4 GHz, 150 m; WS2 two-way, UHF, 500 m (live shop). The three shared Whisper Active accessories (10-port charger, mini USB cable, belt clip) count for both Active systems.
   - Filters by use case are for step 2.
 - **Whisper Y:** battery is now 160 h everywhere (card, product page, home tile).
+
+## Update: simpler side basket and home (22 Dec 2026, after the review with Alessio)
+
+- **Side basket:** one main button (Checkout · total). "View basket" is a text link; "Continue shopping" is gone (close with the X or the backdrop). System check: when one thing is missing it has its own Add; when more are missing there is a single "Add everything missing". "Often added" shows at most 2 items, each with a "+ Add" text link.
+- **Shop home:** the "One transmitter. Every receiver." tiles are removed (they repeated the kits and the one-way card). The home is now: kits, guarantees, one-way / two-way, other ways to get Whisper.
+- **All products:** technical filters are Communication and Range. Frequency is removed to keep filters simple; size (weight) not added.
+- Draft email to Sara with the open points: [`email-sara-2026-12-22.md`](email-sara-2026-12-22.md).
